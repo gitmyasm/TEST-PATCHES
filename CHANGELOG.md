@@ -1,3 +1,9 @@
+## [1.0.0-dev.94](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.93...v1.0.0-dev.94) (2026-12-10)
+
+### ✨ New Features
+
+* Add Instant Mail patches (remove ads/trackers, unlock pro, disable update check) ([9229490](https://github.com/gitmyasm/TEST-PATCHES/commit/9229490278657b9ed9ff8b53026de1bb7ff5233d))
+
 ## [1.0.0-dev.93](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.92...v1.0.0-dev.93) (2026-11-27)
 
 ### ✨ New Features

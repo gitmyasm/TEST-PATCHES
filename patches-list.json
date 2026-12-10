@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.93",
+  "version": "1.0.0-dev.94",
   "patches": [
     {
       "name": "AOSP Compatibility (No Google Services)",
@@ -397,6 +397,33 @@
           "targets": [
             {
               "version": "4.12",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Update Check",
+      "description": "Disables Instant Mail's Expo Updates check on launch.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.temporary.email.pro",
+          "name": "Instant Mail",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#2196F3",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "8.0.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1157,6 +1184,33 @@
     },
     {
       "name": "Remove Ads",
+      "description": "Removes AdMob interstitial, rewarded, app-open, banner, and native ads from Instant Mail.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.temporary.email.pro",
+          "name": "Instant Mail",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#2196F3",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "8.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Ads",
       "description": "Removes advertising identifiers and ad SDK components from Noji.",
       "default": false,
       "category": null,
@@ -1199,6 +1253,33 @@
           "targets": [
             {
               "version": "4.12",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Trackers",
+      "description": "Removes analytics, install-referrer, crash, and diagnostics components from Instant Mail.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.temporary.email.pro",
+          "name": "Instant Mail",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#2196F3",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "8.0.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1334,6 +1415,33 @@
           "targets": [
             {
               "version": "26.44.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Pro",
+      "description": "Reports an active local RevenueCat entitlement (Pro) to Instant Mail. Server-side subscription state is unchanged.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.temporary.email.pro",
+          "name": "Instant Mail",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#2196F3",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "8.0.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
