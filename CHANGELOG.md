@@ -1,3 +1,9 @@
+## [1.0.0-dev.95](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.94...v1.0.0-dev.95) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **instantmail:** Correct EntitlementInfo fingerprint method name (isActive vs getIsActive) ([828a99e](https://github.com/gitmyasm/TEST-PATCHES/commit/828a99ed5ccfc298b20aa6c4f6ff412bb4f40679))
+
 ## [1.0.0-dev.94](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.93...v1.0.0-dev.94) (2026-12-10)
 
 ### ✨ New Features

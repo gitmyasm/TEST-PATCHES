@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-10T20:31:44",
-  "description": "## [1.0.0-dev.94](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.93...v1.0.0-dev.94) (2026-12-10)\n\n### ✨ New Features\n\n* Add Instant Mail patches (remove ads/trackers, unlock pro, disable update check) ([9229490](https://github.com/gitmyasm/TEST-PATCHES/commit/9229490278657b9ed9ff8b53026de1bb7ff5233d))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.94/patches-1.0.0-dev.94.mpp",
+  "created_at": "2026-12-11T00:47:33",
+  "description": "## [1.0.0-dev.95](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.94...v1.0.0-dev.95) (2026-12-11)\n\n### 🐛 Bug Fixes\n\n* **instantmail:** Correct EntitlementInfo fingerprint method name (isActive vs getIsActive) ([828a99e](https://github.com/gitmyasm/TEST-PATCHES/commit/828a99ed5ccfc298b20aa6c4f6ff412bb4f40679))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.95/patches-1.0.0-dev.95.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.94"
+  "version": "1.0.0-dev.95"
 }
