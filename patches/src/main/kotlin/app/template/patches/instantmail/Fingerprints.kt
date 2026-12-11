@@ -44,7 +44,7 @@ object NativeAdLoadFingerprint : Fingerprint(
 /** RevenueCat entitlement activity flag read by the hybrid-common mapper. */
 object EntitlementIsActiveFingerprint : Fingerprint(
     definingClass = "Lcom/revenuecat/purchases/EntitlementInfo;",
-    name = "getIsActive",
+    name = "isActive",
     isStatic = false,
     returnType = "Z",
     parameters = emptyList(),
