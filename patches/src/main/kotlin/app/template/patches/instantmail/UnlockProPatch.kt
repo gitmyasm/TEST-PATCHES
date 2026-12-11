@@ -29,128 +29,109 @@ val unlockInstantMailProPatch = bytecodePatch(
         EntitlementIsActiveFingerprint.method.returnEarly(true)
 
         val method = CustomerInfoMapFingerprint.method
-        val instructions = method.implementation?.instructions
+        val impl = method.implementation
             ?: throw PatchException("CustomerInfo mapper has no body")
+        val instructions = impl.instructions
+            ?: throw PatchException("CustomerInfo mapper has no instructions")
         val returnIndex = instructions.indexOfLast { it.opcode == Opcode.RETURN_OBJECT }
         if (returnIndex < 0) throw PatchException("CustomerInfo mapper return not found")
-        val resultRegister = (instructions[returnIndex] as? OneRegisterInstruction)?.registerA
+        val resultReg = (instructions[returnIndex] as? OneRegisterInstruction)?.registerA
             ?: throw PatchException("CustomerInfo mapper return register not found")
 
-        // Method has .locals 9 (v0-v8). resultRegister is one of them.
-        // Reserve result register + v0..v8 excluding it.
-        val availableRegs = (0..8).filter { it != resultRegister }.toList()
-        if (availableRegs.size < 6) {
-            throw PatchException("CustomerInfo mapper has too few registers (need 6, have ${availableRegs.size})")
-        }
-        // Assign: key=0, value=1, entitlements=2, all=3, active=4, entry=5
-        val key = availableRegs[0]
-        val value = availableRegs[1]
-        val entitlements = availableRegs[2]
-        val all = availableRegs[3]
-        val active = availableRegs[4]
-        val entry = availableRegs[5]
-        val result = resultRegister
+        // Method has .locals 9 (v0-v8). Pick temp registers excluding the result register.
+        val temps = (0..8).filter { it != resultReg }.toList()
+        if (temps.size < 5) throw PatchException("CustomerInfo mapper has too few registers")
+        val key = temps[0]
+        val scratch = temps[1]
+        val ent = temps[2]
+        val all = temps[3]
+        val active = temps[4]
+        val entry = temps[5]
+        val result = resultReg
 
-        fun StringBuilder.putString(mapReg: Int, k: String, v: String) {
+        fun StringBuilder.put(mapReg: Int, k: String, v: String) {
             append("const-string v$key, \"$k\"\n")
-            append("const-string v$value, \"$v\"\n")
-            append("invoke-interface {v$mapReg, v$key, v$value}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
-            append("move-result-object v$key\n")  // reuse key as tmp
+            append("const-string v$scratch, \"$v\"\n")
+            append("invoke-interface {v$mapReg, v$key, v$scratch}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("move-result-object v$key\n")
+        }
+
+        fun StringBuilder.putBool(mapReg: Int, k: String, v: Boolean) {
+            append("const-string v$key, \"$k\"\n")
+            append("const/4 v$scratch, ${if (v) "0x1" else "0x0"}\n")
+            append("invoke-static {v$scratch}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;\n")
+            append("move-result-object v$scratch\n")
+            append("invoke-interface {v$mapReg, v$key, v$scratch}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("move-result-object v$key\n")
         }
 
         fun StringBuilder.putNull(mapReg: Int, k: String) {
             append("const-string v$key, \"$k\"\n")
-            append("const/4 v$value, 0x0\n")
-            append("invoke-interface {v$mapReg, v$key, v$value}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
-            append("move-result-object v$key\n")
-        }
-
-        fun StringBuilder.putBoolean(mapReg: Int, k: String, v: Boolean) {
-            append("const-string v$key, \"$k\"\n")
-            append("const/4 v$value, ${if (v) "0x1" else "0x0"}\n")
-            append("invoke-static {v$value}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;\n")
-            append("move-result-object v$value\n")
-            append("invoke-interface {v$mapReg, v$key, v$value}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
-            append("move-result-object v$key\n")
-        }
-
-        fun StringBuilder.putLong(mapReg: Int, k: String, v: Long) {
-            append("const-string v$key, \"$k\"\n")
-            // Use value and next register for wide (value+1)
-            val wideHi = (value + 1) % 9
-            if (wideHi == result || wideHi == key) {
-                // skip result and key
-            }
-            append("const-wide v$value, 0x${v.toString(16)}L\n")
-            append("invoke-static {v$value, v$wideHi}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;\n")
-            append("move-result-object v$value\n")
-            append("invoke-interface {v$mapReg, v$key, v$value}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("const/4 v$scratch, 0x0\n")
+            append("invoke-interface {v$mapReg, v$key, v$scratch}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
             append("move-result-object v$key\n")
         }
 
         val smali = buildString {
-            // entitlements = result["entitlements"]; all/active from it.
+            // entitlements = result["entitlements"]
             append("const-string v$key, \"entitlements\"\n")
             append("invoke-interface {v$result, v$key}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;\n")
-            append("move-result-object v$entitlements\n")
-            append("check-cast v$entitlements, Ljava/util/Map;\n")
+            append("move-result-object v$ent\n")
+            append("check-cast v$ent, Ljava/util/Map;\n")
+
+            // all = entitlements["all"]; active = entitlements["active"]
             append("const-string v$key, \"all\"\n")
-            append("invoke-interface {v$entitlements, v$key}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("invoke-interface {v$ent, v$key}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;\n")
             append("move-result-object v$all\n")
             append("check-cast v$all, Ljava/util/Map;\n")
             append("const-string v$key, \"active\"\n")
-            append("invoke-interface {v$entitlements, v$key}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("invoke-interface {v$ent, v$key}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;\n")
             append("move-result-object v$active\n")
             append("check-cast v$active, Ljava/util/Map;\n")
 
-            // Entitlement IDs: just the most likely ones
-            for (id in listOf("premium", "pro", "instant_mail_pro")) {
-                append("new-instance v$entry, Ljava/util/LinkedHashMap;\n")
-                append("invoke-direct {v$entry}, Ljava/util/LinkedHashMap;-><init>()V\n")
-                putString(entry, "identifier", id)
-                putBoolean(entry, "isActive", true)
-                putBoolean(entry, "willRenew", true)
-                putString(entry, "periodType", "NORMAL")
-                putLong(entry, "latestPurchaseDateMillis", 0x18cc251f400L)
-                putString(entry, "latestPurchaseDate", "2024-01-01T00:00:00.000Z")
-                putString(entry, "originalPurchaseDate", "2024-01-01T00:00:00.000Z")
-                putLong(entry, "originalPurchaseDateMillis", 0x18cc251f400L)
-                putString(entry, "expirationDate", "2099-12-31T23:59:59.000Z")
-                putLong(entry, "expirationDateMillis", 0x3bb2cc3d418L)
-                putString(entry, "store", "PLAY_STORE")
-                putString(entry, "productIdentifier", "com.temporary.email.pro.premium")
-                putNull(entry, "productPlanIdentifier")
-                putBoolean(entry, "isSandbox", false)
-                putNull(entry, "unsubscribeDetectedAt")
-                putNull(entry, "unsubscribeDetectedAtMillis")
-                putNull(entry, "billingIssueDetectedAt")
-                putNull(entry, "billingIssueDetectedAtMillis")
-                putString(entry, "ownershipType", "PURCHASED")
-                putString(entry, "verification", "NOT_REQUESTED")
+            // entry = new LinkedHashMap()
+            append("new-instance v$entry, Ljava/util/LinkedHashMap;\n")
+            append("invoke-direct {v$entry}, Ljava/util/LinkedHashMap;-><init>()V\n")
 
-                append("const-string v$key, \"$id\"\n")
-                append("invoke-interface {v$all, v$key, v$entry}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
-                append("move-result-object v$key\n")
-                append("const-string v$key, \"$id\"\n")
-                append("invoke-interface {v$active, v$key, v$entry}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
-                append("move-result-object v$key\n")
-            }
+            // entry fields
+            put(entry, "identifier", "premium")
+            putBool(entry, "isActive", true)
+            putBool(entry, "willRenew", true)
+            put(entry, "periodType", "NORMAL")
+            put(entry, "store", "PLAY_STORE")
+            put(entry, "productIdentifier", "com.temporary.email.pro.premium")
+            putNull(entry, "productPlanIdentifier")
+            putBool(entry, "isSandbox", false)
+            putNull(entry, "unsubscribeDetectedAt")
+            putNull(entry, "unsubscribeDetectedAtMillis")
+            putNull(entry, "billingIssueDetectedAt")
+            putNull(entry, "billingIssueDetectedAtMillis")
+            put(entry, "ownershipType", "PURCHASED")
+            put(entry, "verification", "NOT_REQUESTED")
 
-            // activeSubscriptions / allPurchasedProductIdentifiers lists.
-            for (listKey in listOf("activeSubscriptions", "allPurchasedProductIdentifiers")) {
-                append("const-string v$key, \"$listKey\"\n")
-                append("invoke-interface {v$result, v$key}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;\n")
-                append("move-result-object v$entitlements\n")  // reuse entitlements as list tmp
-                append("check-cast v$entitlements, Ljava/util/List;\n")
-                for (productId in listOf("com.temporary.email.pro.premium", "rc_monthly")) {
-                    append("const-string v$value, \"$productId\"\n")
-                    append("invoke-interface {v$entitlements, v$value}, Ljava/util/List;->add(Ljava/lang/Object;)Z\n")
-                    append("move-result v$key\n")
-                }
-            }
+            // all["premium"] = entry
+            append("const-string v$key, \"premium\"\n")
+            append("invoke-interface {v$all, v$key, v$entry}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("move-result-object v$key\n")
 
-            putString(result, "latestExpirationDate", "2099-12-31T23:59:59.000Z")
-            putLong(result, "latestExpirationDateMillis", 0x3bb2cc3d418L)
+            // active["premium"] = entry
+            append("const-string v$key, \"premium\"\n")
+            append("invoke-interface {v$active, v$key, v$entry}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("move-result-object v$key\n")
+
+            // activeSubscriptions = empty list
+            append("const-string v$key, \"activeSubscriptions\"\n")
+            append("invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;\n")
+            append("move-result-object v$scratch\n")
+            append("invoke-interface {v$result, v$key, v$scratch}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("move-result-object v$key\n")
+
+            // allPurchasedProductIdentifiers = empty list
+            append("const-string v$key, \"allPurchasedProductIdentifiers\"\n")
+            append("invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;\n")
+            append("move-result-object v$scratch\n")
+            append("invoke-interface {v$result, v$key, v$scratch}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n")
+            append("move-result-object v$key\n")
         }
 
         method.addInstructions(returnIndex, smali)
