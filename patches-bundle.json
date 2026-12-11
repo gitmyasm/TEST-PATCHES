@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-11T00:47:33",
-  "description": "## [1.0.0-dev.95](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.94...v1.0.0-dev.95) (2026-12-11)\n\n### 🐛 Bug Fixes\n\n* **instantmail:** Correct EntitlementInfo fingerprint method name (isActive vs getIsActive) ([828a99e](https://github.com/gitmyasm/TEST-PATCHES/commit/828a99ed5ccfc298b20aa6c4f6ff412bb4f40679))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.95/patches-1.0.0-dev.95.mpp",
+  "created_at": "2026-12-11T01:01:53",
+  "description": "## [1.0.0-dev.96](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.95...v1.0.0-dev.96) (2026-12-11)\n\n### 🐛 Bug Fixes\n\n* **instantmail:** Fit Unlock Pro injection into 9 registers ([17c019f](https://github.com/gitmyasm/TEST-PATCHES/commit/17c019ff202b949c8be804c5836e75596f84cf42))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.96/patches-1.0.0-dev.96.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.95"
+  "version": "1.0.0-dev.96"
 }

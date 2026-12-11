@@ -1,3 +1,9 @@
+## [1.0.0-dev.96](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.95...v1.0.0-dev.96) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **instantmail:** Fit Unlock Pro injection into 9 registers ([17c019f](https://github.com/gitmyasm/TEST-PATCHES/commit/17c019ff202b949c8be804c5836e75596f84cf42))
+
 ## [1.0.0-dev.95](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.94...v1.0.0-dev.95) (2026-12-11)
 
 ### 🐛 Bug Fixes
