@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.97",
+  "version": "1.0.0-dev.98",
   "patches": [
     {
       "name": "AOSP Compatibility (No Google Services)",
@@ -192,6 +192,33 @@
       "options": []
     },
     {
+      "name": "Bypass Play License Check",
+      "description": "Disables the PairIP license check so the app no longer validates the Play license of the installation.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.xmind.doughnut",
+          "name": "Xmind",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF6B00",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "27.01.05470",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Bypass Root Detection",
       "description": "Bypasses a local Paytm OAuth rooted-device check.",
       "default": true,
@@ -354,6 +381,35 @@
       "options": []
     },
     {
+      "name": "Disable Root Checks",
+      "description": "Bypasses root detection, signature hash verification, and tamper checks.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "org.clipbox.player",
+          "name": "ClipBox",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF6B00",
+          "signatures": [
+            "72497d5dd9cf99778ee3d3b8182d469b2613742d246d2dc6ffa89d5c9d362447"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.6.3.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable SSL Pinning",
       "description": "Disables local SSL certificate pinning in Paytm network utilities.",
       "default": true,
@@ -397,6 +453,35 @@
           "targets": [
             {
               "version": "4.12",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Update Check",
+      "description": "Prevents the force update dialog from appearing on startup.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "org.clipbox.player",
+          "name": "ClipBox",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF6B00",
+          "signatures": [
+            "72497d5dd9cf99778ee3d3b8182d469b2613742d246d2dc6ffa89d5c9d362447"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.6.3.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1184,6 +1269,35 @@
     },
     {
       "name": "Remove Ads",
+      "description": "Skips ad proxy startup and player popup ad display so ads are not shown locally.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "org.clipbox.player",
+          "name": "ClipBox",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF6B00",
+          "signatures": [
+            "72497d5dd9cf99778ee3d3b8182d469b2613742d246d2dc6ffa89d5c9d362447"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.6.3.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Ads",
       "description": "Removes AdMob interstitial, rewarded, app-open, banner, and native ads from Instant Mail.",
       "default": false,
       "category": null,
@@ -1253,6 +1367,35 @@
           "targets": [
             {
               "version": "4.12",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Trackers",
+      "description": "Disables tracker fetch, device reporting, and ad proxy startup.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "org.clipbox.player",
+          "name": "ClipBox",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF6B00",
+          "signatures": [
+            "72497d5dd9cf99778ee3d3b8182d469b2613742d246d2dc6ffa89d5c9d362447"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.6.3.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1400,6 +1543,35 @@
     },
     {
       "name": "Unlock Premium",
+      "description": "Unlocks ClipBox premium locally (VIP, optionally at Founder tier).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "org.clipbox.player",
+          "name": "ClipBox",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF6B00",
+          "signatures": [
+            "72497d5dd9cf99778ee3d3b8182d469b2613742d246d2dc6ffa89d5c9d362447"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.6.3.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
       "description": "Marks the existing Qonversion Premium entitlement as active.",
       "default": true,
       "category": null,
@@ -1415,6 +1587,33 @@
           "targets": [
             {
               "version": "26.44.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium Subscription",
+      "description": "Makes the account, drive, and trial subscription checks always report an active subscription, unlocking every premium feature.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.xmind.doughnut",
+          "name": "Xmind",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF6B00",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "27.01.05470",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

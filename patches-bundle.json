@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-11T01:50:11",
-  "description": "## [1.0.0-dev.97](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.96...v1.0.0-dev.97) (2026-12-11)\n\n### 🐛 Bug Fixes\n\n* **instantmail:** Safe register allocation for Unlock Pro smali injection ([09228a1](https://github.com/gitmyasm/TEST-PATCHES/commit/09228a16bb0991e39e1676d43e613f84cf94485f))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.97/patches-1.0.0-dev.97.mpp",
+  "created_at": "2026-12-11T04:38:03",
+  "description": "## [1.0.0-dev.98](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.97...v1.0.0-dev.98) (2026-12-11)\n\n### ✨ New Features\n\n* Add ClipBox and Xmind patches from MPP sources ([12be230](https://github.com/gitmyasm/TEST-PATCHES/commit/12be2302eae8ee2084fac812cea03c78b15b9743))\n\n### 🐛 Bug Fixes\n\n* Fix type mismatches and missing imports in ClipBox/Xmind patches ([ec027a8](https://github.com/gitmyasm/TEST-PATCHES/commit/ec027a8e6096f9b7843a1017e2baeda058023617))\n* Update ClipBox patches with correct API usage ([e5a4c16](https://github.com/gitmyasm/TEST-PATCHES/commit/e5a4c16e1a47daac37d0bdbdb261802515a61607))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.98/patches-1.0.0-dev.98.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.97"
+  "version": "1.0.0-dev.98"
 }

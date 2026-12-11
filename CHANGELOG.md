@@ -1,3 +1,14 @@
+## [1.0.0-dev.98](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.97...v1.0.0-dev.98) (2026-12-11)
+
+### ✨ New Features
+
+* Add ClipBox and Xmind patches from MPP sources ([12be230](https://github.com/gitmyasm/TEST-PATCHES/commit/12be2302eae8ee2084fac812cea03c78b15b9743))
+
+### 🐛 Bug Fixes
+
+* Fix type mismatches and missing imports in ClipBox/Xmind patches ([ec027a8](https://github.com/gitmyasm/TEST-PATCHES/commit/ec027a8e6096f9b7843a1017e2baeda058023617))
+* Update ClipBox patches with correct API usage ([e5a4c16](https://github.com/gitmyasm/TEST-PATCHES/commit/e5a4c16e1a47daac37d0bdbdb261802515a61607))
+
 ## [1.0.0-dev.97](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.96...v1.0.0-dev.97) (2026-12-11)
 
 ### 🐛 Bug Fixes
