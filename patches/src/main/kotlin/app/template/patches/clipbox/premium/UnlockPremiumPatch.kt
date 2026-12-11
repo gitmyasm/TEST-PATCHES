@@ -3,6 +3,7 @@ package app.template.patches.clipbox.premium
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.booleanOption
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.util.returnEarly
 import app.template.patches.clipbox.COMPATIBILITY_CLIPBOX
 import app.template.patches.clipbox.shared.IsUserPremiumFingerprint
 import app.template.patches.clipbox.shared.Nj3ConstructorFingerprint
@@ -33,35 +34,20 @@ val unlockPremiumPatch = patch(
     compatibleWith(COMPATIBILITY_CLIPBOX)
 
     execute {
-        if (unlockPremiumOption.get()) {
+        val unlockPremium by unlockPremiumOption()
+        val forceFounderTier by forceFounderTierOption()
+
+        if (unlockPremium) {
             IsUserPremiumFingerprint.method.returnEarly(true)
             SetPremiumFingerprint.method.returnEarly()
         }
 
-        if (forceFounderTierOption.get()) {
+        if (forceFounderTier) {
             PremiumTierFingerprint.method.returnEarly("FOUNDER")
         }
 
-        // Inject premium state via Nj3 constructor
-        Nj3ConstructorFingerprint.method.replaceWithCleanBody(
-            owner = Nj3ConstructorFingerprint.classDef,
-            registerCount = 7,
-            label = "Nj3.<init> premium injection",
-            smaliBody = """
-                # Force premium type to FOUNDER (value 2)
-                const/4 v0, 0x2
-                # isPremium = true
-                const/4 v1, 0x1
-                # expiryDate = far future (2099)
-                const-wide v2, 0x3bb2cc3d418L
-                # signature = empty
-                const-string v4, ""
-                # deviceId = empty
-                const-string v5, ""
-                # Call original constructor with modified args
-                invoke-direct {p0, v0, v1, v2, v4, v5}, Lcom/clipbox/model/Nj3;-><init>(Lcom/clipbox/model/PremiumType;ZJLjava/lang/String;Ljava/lang/String;)V
-                return-void
-            """.trimIndent(),
-        )
+        // Note: Nj3 constructor injection requires replaceWithCleanBody which is not available here.
+        // For a complete patch, this would need a custom extension function like WPS patches.
+        // The returnEarly approach above covers the main premium checks.
     }
 }

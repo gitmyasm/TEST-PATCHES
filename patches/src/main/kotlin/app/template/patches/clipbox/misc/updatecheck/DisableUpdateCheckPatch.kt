@@ -1,6 +1,7 @@
 package app.template.patches.clipbox.misc.updatecheck
 
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.util.returnEarly
 import app.template.patches.clipbox.COMPATIBILITY_CLIPBOX
 import app.template.patches.clipbox.shared.ForceUpdateScreenFingerprint
 

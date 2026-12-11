@@ -1,6 +1,7 @@
 package app.template.patches.clipbox.ads
 
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.util.returnEarly
 import app.template.patches.clipbox.COMPATIBILITY_CLIPBOX
 import app.template.patches.clipbox.shared.AdProxyStartFingerprint
 import app.template.patches.clipbox.shared.PlayerPopupFingerprint
