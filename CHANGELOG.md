@@ -1,3 +1,9 @@
+## [1.0.0-dev.97](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.96...v1.0.0-dev.97) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **instantmail:** Safe register allocation for Unlock Pro smali injection ([09228a1](https://github.com/gitmyasm/TEST-PATCHES/commit/09228a16bb0991e39e1676d43e613f84cf94485f))
+
 ## [1.0.0-dev.96](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.95...v1.0.0-dev.96) (2026-12-11)
 
 ### 🐛 Bug Fixes
