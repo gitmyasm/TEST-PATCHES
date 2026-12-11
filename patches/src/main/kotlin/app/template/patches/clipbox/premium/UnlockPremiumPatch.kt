@@ -37,17 +37,13 @@ val unlockPremiumPatch = patch(
         val unlockPremium by unlockPremiumOption()
         val forceFounderTier by forceFounderTierOption()
 
-        if (unlockPremium) {
+        if (unlockPremium == true) {
             IsUserPremiumFingerprint.method.returnEarly(true)
             SetPremiumFingerprint.method.returnEarly()
         }
 
-        if (forceFounderTier) {
+        if (forceFounderTier == true) {
             PremiumTierFingerprint.method.returnEarly("FOUNDER")
         }
-
-        // Note: Nj3 constructor injection requires replaceWithCleanBody which is not available here.
-        // For a complete patch, this would need a custom extension function like WPS patches.
-        // The returnEarly approach above covers the main premium checks.
     }
 }
