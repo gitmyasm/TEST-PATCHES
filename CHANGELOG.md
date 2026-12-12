@@ -1,3 +1,9 @@
+## [1.0.0-dev.101](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.100...v1.0.0-dev.101) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* **banglakeyboard:** Force premium flow value and subscription state in Unlock Premium ([a490403](https://github.com/gitmyasm/TEST-PATCHES/commit/a490403f16ff02e9956be23d647e25d21ce6a844))
+
 ## [1.0.0-dev.100](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.99...v1.0.0-dev.100) (2026-12-12)
 
 ### 🐛 Bug Fixes
