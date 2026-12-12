@@ -13,18 +13,19 @@ into [SM-PATCHES](https://github.com/gitmyasm/SM-PATCHES).
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0-dev.98](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.98)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**53 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.99](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.99)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**56 patches** across **9 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**ClipBox**](PATCHES.md#clipbox-orgclipboxplayer) | 5 | `1.6.3.2` | [`org.clipbox.player`](https://play.google.com/store/apps/details?id=org.clipbox.player) |
-| 2 | [**Cool Mind**](PATCHES.md#cool-mind-mindmapmindcool) | 3 | `4.0.0` | [`mindmap.mind.cool`](https://play.google.com/store/apps/details?id=mindmap.mind.cool) |
-| 3 | [**Instant Mail**](PATCHES.md#instant-mail-comtemporaryemailpro) | 4 | `8.0.0` | [`com.temporary.email.pro`](https://play.google.com/store/apps/details?id=com.temporary.email.pro) |
-| 4 | [**Noji**](PATCHES.md#noji-comvedasappsflashcards) | 4 | `26.44.0` | [`com.vedasapps.flashcards`](https://play.google.com/store/apps/details?id=com.vedasapps.flashcards) |
-| 5 | [**Paytm**](PATCHES.md#paytm-netone97paytm) | 9 | `10.86.13` | [`net.one97.paytm`](https://play.google.com/store/apps/details?id=net.one97.paytm) |
-| 6 | [**Temp Mail**](PATCHES.md#temp-mail-comtempmail) | 7 | `4.12` | [`com.tempmail`](https://play.google.com/store/apps/details?id=com.tempmail) |
-| 7 | [**WPS Office**](PATCHES.md#wps-office-cnwpsmoffice_eng) | 19 | `26.11.1`, `26.11.2` | [`cn.wps.moffice_eng`](https://play.google.com/store/apps/details?id=cn.wps.moffice_eng) |
-| 8 | [**Xmind**](PATCHES.md#xmind-netxminddoughnut) | 2 | `27.01.05470` | [`net.xmind.doughnut`](https://play.google.com/store/apps/details?id=net.xmind.doughnut) |
+| 1 | [**Bangla Keyboard**](PATCHES.md#bangla-keyboard-combanglakeyboardforandroid) | 3 | `17.7.6` | [`com.bangla.keyboard.for.android`](https://play.google.com/store/apps/details?id=com.bangla.keyboard.for.android) |
+| 2 | [**ClipBox**](PATCHES.md#clipbox-orgclipboxplayer) | 5 | `1.6.3.2` | [`org.clipbox.player`](https://play.google.com/store/apps/details?id=org.clipbox.player) |
+| 3 | [**Cool Mind**](PATCHES.md#cool-mind-mindmapmindcool) | 3 | `4.0.0` | [`mindmap.mind.cool`](https://play.google.com/store/apps/details?id=mindmap.mind.cool) |
+| 4 | [**Instant Mail**](PATCHES.md#instant-mail-comtemporaryemailpro) | 4 | `8.0.0` | [`com.temporary.email.pro`](https://play.google.com/store/apps/details?id=com.temporary.email.pro) |
+| 5 | [**Noji**](PATCHES.md#noji-comvedasappsflashcards) | 4 | `26.44.0` | [`com.vedasapps.flashcards`](https://play.google.com/store/apps/details?id=com.vedasapps.flashcards) |
+| 6 | [**Paytm**](PATCHES.md#paytm-netone97paytm) | 9 | `10.86.13` | [`net.one97.paytm`](https://play.google.com/store/apps/details?id=net.one97.paytm) |
+| 7 | [**Temp Mail**](PATCHES.md#temp-mail-comtempmail) | 7 | `4.12` | [`com.tempmail`](https://play.google.com/store/apps/details?id=com.tempmail) |
+| 8 | [**WPS Office**](PATCHES.md#wps-office-cnwpsmoffice_eng) | 19 | `26.11.1`, `26.11.2` | [`cn.wps.moffice_eng`](https://play.google.com/store/apps/details?id=cn.wps.moffice_eng) |
+| 9 | [**Xmind**](PATCHES.md#xmind-netxminddoughnut) | 2 | `27.01.05470` | [`net.xmind.doughnut`](https://play.google.com/store/apps/details?id=net.xmind.doughnut) |
 <!-- PATCHES_END -->
 
 ## Cloud reversing (no local tools needed)

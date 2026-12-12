@@ -1,3 +1,9 @@
+## [1.0.0-dev.99](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.98...v1.0.0-dev.99) (2026-12-12)
+
+### ✨ New Features
+
+* Add Bangla Keyboard v17.7.6 patches (unlock premium, remove ads/trackers) ([90d0790](https://github.com/gitmyasm/TEST-PATCHES/commit/90d0790896f95135cb17e3be1231d38b8ca15f3a))
+
 ## [1.0.0-dev.98](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.97...v1.0.0-dev.98) (2026-12-11)
 
 ### ✨ New Features

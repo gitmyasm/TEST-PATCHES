@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-11T04:38:03",
-  "description": "## [1.0.0-dev.98](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.97...v1.0.0-dev.98) (2026-12-11)\n\n### ✨ New Features\n\n* Add ClipBox and Xmind patches from MPP sources ([12be230](https://github.com/gitmyasm/TEST-PATCHES/commit/12be2302eae8ee2084fac812cea03c78b15b9743))\n\n### 🐛 Bug Fixes\n\n* Fix type mismatches and missing imports in ClipBox/Xmind patches ([ec027a8](https://github.com/gitmyasm/TEST-PATCHES/commit/ec027a8e6096f9b7843a1017e2baeda058023617))\n* Update ClipBox patches with correct API usage ([e5a4c16](https://github.com/gitmyasm/TEST-PATCHES/commit/e5a4c16e1a47daac37d0bdbdb261802515a61607))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.98/patches-1.0.0-dev.98.mpp",
+  "created_at": "2026-12-12T04:37:23",
+  "description": "## [1.0.0-dev.99](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.98...v1.0.0-dev.99) (2026-12-12)\n\n### ✨ New Features\n\n* Add Bangla Keyboard v17.7.6 patches (unlock premium, remove ads/trackers) ([90d0790](https://github.com/gitmyasm/TEST-PATCHES/commit/90d0790896f95135cb17e3be1231d38b8ca15f3a))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.99/patches-1.0.0-dev.99.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.98"
+  "version": "1.0.0-dev.99"
 }
