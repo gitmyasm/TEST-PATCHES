@@ -6,9 +6,9 @@ import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
 import com.android.tools.smali.dexlib2.Opcode
+import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
-import com.android.tools.smali.dexlib2.iface.instruction.ThreeRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.StringReference
 
@@ -85,11 +85,11 @@ private fun forceStoredEntitlementTrueOnPersist() {
         reference?.definingClass == "Landroid/content/SharedPreferences\$Editor;" && reference.name == "putBoolean"
     } ?: throw PatchException("putBoolean call not found in purchase processing")
 
-    val putInstruction = instructions[putIndex] as? ThreeRegisterInstruction
+    val putInstruction = instructions[putIndex] as? FiveRegisterInstruction
         ?: throw PatchException("putBoolean registers not found in purchase processing")
 
     method.addInstructions(
         putIndex,
-        "const/4 v${putInstruction.registerC}, 0x1",
+        "const/4 v${putInstruction.registerE}, 0x1",
     )
 }
