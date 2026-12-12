@@ -25,6 +25,15 @@ object PremiumGetterFingerprint : Fingerprint(
     parameters = emptyList(),
 )
 
+/** Subscription-state check: true when a subscription object is present. */
+object PremiumSubscriptionFingerprint : Fingerprint(
+    definingClass = "Lcom/deshkeyboard/billing/d;",
+    name = "b",
+    isStatic = true,
+    returnType = "Z",
+    parameters = emptyList(),
+)
+
 /** Processes purchase results and persists the premium entitlement. */
 object BillingProcessPurchasesFingerprint : Fingerprint(
     definingClass = "Lcom/deshkeyboard/billing/e;",

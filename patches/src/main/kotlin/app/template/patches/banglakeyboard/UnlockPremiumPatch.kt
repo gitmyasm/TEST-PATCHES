@@ -29,10 +29,12 @@ val unlockPremiumPatch = patch(
     compatibleWith(COMPATIBILITY_BANGLA_KEYBOARD)
 
     execute {
-        // Central choke point: every local premium check reads through here.
+        // Central choke points: premium getter and subscription state.
         PremiumGetterFingerprint.method.returnEarly(true)
+        PremiumSubscriptionFingerprint.method.returnEarly(true)
 
         forceStoredEntitlementTrueAtInit()
+        forcePremiumFlowTrueOnPersist()
         forceStoredEntitlementTrueOnPersist()
     }
 }
@@ -65,6 +67,27 @@ private fun forceStoredEntitlementTrueAtInit() {
     method.replaceInstruction(
         getIndex + 1,
         "const/4 v${resultInstruction.registerA}, 0x1",
+    )
+}
+
+/** Forces the premium flow value set during purchase processing to true. */
+private fun forcePremiumFlowTrueOnPersist() {
+    val method = BillingProcessPurchasesFingerprint.method
+    val instructions = method.implementation?.instructions
+        ?: throw PatchException("Billing purchase processing has no body")
+
+    val setIndex = instructions.indexOfFirst { instruction ->
+        val reference = (instruction as? ReferenceInstruction)?.reference as? MethodReference
+        reference?.definingClass == "Lzv/w0;" && reference.name == "j"
+    }
+    if (setIndex < 0) throw PatchException("premium flow setter not found in purchase processing")
+
+    val setInstruction = instructions[setIndex] as? FiveRegisterInstruction
+        ?: throw PatchException("premium flow setter registers not found in purchase processing")
+
+    method.addInstructions(
+        setIndex,
+        "sget-object v${setInstruction.registerE}, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;",
     )
 }
 
