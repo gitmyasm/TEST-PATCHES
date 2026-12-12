@@ -1,3 +1,9 @@
+## [1.0.0-dev.100](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.99...v1.0.0-dev.100) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* **banglakeyboard:** Use FiveRegisterInstruction for putBoolean value register ([9aafbac](https://github.com/gitmyasm/TEST-PATCHES/commit/9aafbacb2e449f5f5cb4ad22529b2a78764fa9da))
+
 ## [1.0.0-dev.99](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.98...v1.0.0-dev.99) (2026-12-12)
 
 ### ✨ New Features
