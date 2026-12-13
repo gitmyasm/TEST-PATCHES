@@ -1,7 +1,5 @@
 package app.template.patches.noji
 
-import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
-import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.util.returnEarly
 
@@ -44,23 +42,12 @@ val aospCompatibilityPatch = bytecodePatch(
 }
 
 /**
- * Makes `VMRunner.invoke` return `null` and removes the rest of its body.
+ * Makes `VMRunner.invoke` return `null` so the native VM is never entered.
  *
- * `v0` is used for the null constant: the method declares six locals, so it is
- * part of the frame and never aliases the incoming `p0`/`p1` arguments.
+ * `returnEarly(null)` writes `const/4 v0, 0x0` + `return-object v0` over the
+ * start of the body. `VMRunner.invoke` declares six locals, so `v0` is part of
+ * the frame and never aliases the incoming arguments.
  */
 private fun neuterVmEntryPoint() {
-    val implementation = PairipVmInvokeFingerprint.method.implementation
-        ?: throw PatchException("VMRunner.invoke has no body")
-
-    val instructionCount = implementation.instructions.size
-    if (instructionCount < 2) {
-        throw PatchException("VMRunner.invoke has an unexpected body of $instructionCount instructions")
-    }
-
-    implementation.replaceInstruction(0, "const/4 v0, 0x0")
-    implementation.replaceInstruction(1, "return-object v0")
-    for (index in 2 until instructionCount) {
-        implementation.replaceInstruction(index, "nop")
-    }
+    PairipVmInvokeFingerprint.method.returnEarly(null as Void?)
 }
