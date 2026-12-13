@@ -1,31 +1,30 @@
 package app.template.patches.noji
 
-import app.morphe.patcher.extensions.InstructionExtensions.replaceInstructions
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.returnEarly
 
 /**
- * Marks the existing Qonversion Premium entitlement as active.
+ * Makes Qonversion entitlements report themselves as active.
  *
- * Only the copied `active` value in the entitlement map is changed. The rest
- * of the entitlement payload and all account state are left untouched.
+ * `QEntitlement.isActive()` is a plain field getter in the bundled SDK
+ * (`.locals 1`, `iget-boolean` + `return`), so it is replaced with `return true`.
+ * The entitlement objects themselves are still built from the account's real
+ * Qonversion payload: the entitlement id, dates, renew state, source and
+ * product id are unchanged, and no purchase or account state is created.
+ *
+ * Not changed: server-side entitlements, the Qonversion remote config, receipt
+ * validation, and any feature the backend authorises independently of the
+ * entitlement state.
  */
 @Suppress("unused")
 val unlockPremiumPatch = bytecodePatch(
     name = "Unlock Premium",
-    description = "Marks the existing Qonversion Premium entitlement as active.",
+    description = "Makes Qonversion entitlements report as active so Noji's own premium checks pass. " +
+        "Does not create a purchase, change account state, or bypass server-side and remote-config checks.",
 ) {
     compatibleWith(COMPATIBILITY_NOJI)
 
     execute {
-        QonversionEntitlementMapperFingerprint.method.apply {
-            // Instructions 39-40 read isActive() and box it; 41 consumes the boxed value.
-            replaceInstructions(
-                39,
-                """
-                const/4 v1, 1
-                invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-                """.trimIndent(),
-            )
-        }
+        QonversionEntitlementIsActiveFingerprint.method.returnEarly(true)
     }
 }

@@ -11,6 +11,6 @@ val COMPATIBILITY_NOJI = Compatibility(
     apkFileType = ApkFileType.APKS,
     appIconColor = 0x6A1B9A,
     targets = listOf(
-        AppTarget(version = "26.44.0"),
+        AppTarget(version = "26.44.2"),
     ),
 )
