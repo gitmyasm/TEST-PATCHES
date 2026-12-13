@@ -38,6 +38,23 @@ object PairipSignatureCheckFingerprint : Fingerprint(
 )
 
 /**
+ * Pairip's VM entry point — the only gateway to the native VM.
+ *
+ * `invoke` is ordinary Java: it loads the VM bytecode asset for the requested
+ * program, decrypts it and hands it to the native `executeVM`. Every Pairip
+ * check and every VM-protected method in the bundled libraries goes through
+ * here, so returning `null` from it makes `executeVM` unreachable without
+ * touching the native library at all.
+ */
+object PairipVmInvokeFingerprint : Fingerprint(
+    definingClass = "Lcom/pairip/VMRunner;",
+    name = "invoke",
+    isStatic = true,
+    returnType = "Ljava/lang/Object;",
+    parameters = listOf("Ljava/lang/String;", "[Ljava/lang/Object;"),
+)
+
+/**
  * Pairip's Play licensing check.
  *
  * Called from `com/pairip/application/Application` and
