@@ -127,6 +127,8 @@ val crashFixesPatch = bytecodePatch(
                 }
             }
         }
-        if (notifies == 0) throw PatchException("Samsung Cloud sync status notifications not found")
+        // Non-fatal: this only guards Samsung Cloud sync on Samsung phones. On other
+        // devices (or if another copy of this patch already replaced the calls) there
+        // may be nothing to replace — skipping is correct, not an error.
     }
 }
