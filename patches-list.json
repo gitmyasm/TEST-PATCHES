@@ -1,10 +1,10 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.105",
+  "version": "1.0.0-dev.106",
   "patches": [
     {
       "name": "AOSP Compatibility (No Google Services)",
-      "description": "Stubs Pairip's signature and licensing checks so Noji runs without a Play-signed package or Play Store licensing. Does not remove ad or tracker components and does not affect premium checks.",
+      "description": "Neuters Pairip's signature check, licensing check and native VM entry point so Noji runs without a Play-signed package. Does not remove ad or tracker components and does not affect premium checks.",
       "default": true,
       "category": null,
       "compatiblePackages": [

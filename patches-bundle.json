@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-13T16:11:31",
-  "description": "## [1.0.0-dev.105](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.104...v1.0.0-dev.105) (2026-12-13)\n\n### ✨ New Features\n\n* **noji:** stub Pairip signature and licence checks without index patches ([a2f8460](https://github.com/gitmyasm/TEST-PATCHES/commit/a2f8460872f3c6227e02ea7e5b596619889b07ba))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.105/patches-1.0.0-dev.105.mpp",
+  "created_at": "2026-12-13T16:35:20",
+  "description": "## [1.0.0-dev.106](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.105...v1.0.0-dev.106) (2026-12-13)\n\n### ✨ New Features\n\n* **noji:** neuter Pairip VM entry point like the reference build does ([594ccce](https://github.com/gitmyasm/TEST-PATCHES/commit/594ccce9246e07638b7f30c35666b1c983aeb9dc))\n\n### 🐛 Bug Fixes\n\n* **noji:** use whole-method return override for the Pairip VM stub ([2f8a44b](https://github.com/gitmyasm/TEST-PATCHES/commit/2f8a44bc6acf5857c6abf685dd6ef1f88e43cff8))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.106/patches-1.0.0-dev.106.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.105"
+  "version": "1.0.0-dev.106"
 }

@@ -1,3 +1,13 @@
+## [1.0.0-dev.106](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.105...v1.0.0-dev.106) (2026-12-13)
+
+### ✨ New Features
+
+* **noji:** neuter Pairip VM entry point like the reference build does ([594ccce](https://github.com/gitmyasm/TEST-PATCHES/commit/594ccce9246e07638b7f30c35666b1c983aeb9dc))
+
+### 🐛 Bug Fixes
+
+* **noji:** use whole-method return override for the Pairip VM stub ([2f8a44b](https://github.com/gitmyasm/TEST-PATCHES/commit/2f8a44bc6acf5857c6abf685dd6ef1f88e43cff8))
+
 ## [1.0.0-dev.105](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.104...v1.0.0-dev.105) (2026-12-13)
 
 ### ✨ New Features
