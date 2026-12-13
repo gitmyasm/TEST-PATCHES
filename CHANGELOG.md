@@ -1,3 +1,9 @@
+## [1.0.0-dev.105](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.104...v1.0.0-dev.105) (2026-12-13)
+
+### ✨ New Features
+
+* **noji:** stub Pairip signature and licence checks without index patches ([a2f8460](https://github.com/gitmyasm/TEST-PATCHES/commit/a2f8460872f3c6227e02ea7e5b596619889b07ba))
+
 ## [1.0.0-dev.104](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.103...v1.0.0-dev.104) (2026-12-13)
 
 ### ✨ New Features
