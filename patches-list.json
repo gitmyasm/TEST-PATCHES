@@ -1,34 +1,7 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.106",
+  "version": "1.0.0-dev.107",
   "patches": [
-    {
-      "name": "AOSP Compatibility (No Google Services)",
-      "description": "Neuters Pairip's signature check, licensing check and native VM entry point so Noji runs without a Play-signed package. Does not remove ad or tracker components and does not affect premium checks.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.vedasapps.flashcards",
-          "name": "Noji",
-          "description": null,
-          "apkFileType": "APKS",
-          "appIconColor": "#6A1B9A",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "26.44.2",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
     {
       "name": "Backup to folder",
       "description": "Adds a Local backup row to the bottom of the side menu: backs up changed notes as .sdocx files to a folder you choose (any folder, including SD card or a synced folder).",
@@ -1537,6 +1510,33 @@
           "targets": [
             {
               "version": "4.4.48.15",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "PairIP Bypass",
+      "description": "Disables Pairip's signature and licence checks and the native VM behind them, the same way the reference build does, without shipping any native library. Does not touch premium, ads or trackers.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.vedasapps.flashcards",
+          "name": "Noji",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#6A1B9A",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.44.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

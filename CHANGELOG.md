@@ -1,3 +1,17 @@
+## [1.0.0-dev.107](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.106...v1.0.0-dev.107) (2026-12-13)
+
+### ⚠ BREAKING CHANGES
+
+* **noji:** fresh patch set that mirrors the reference Pairip bypass
+
+### ✨ New Features
+
+* **noji:** fresh patch set that mirrors the reference Pairip bypass ([ab2ee82](https://github.com/gitmyasm/TEST-PATCHES/commit/ab2ee825fc36b5a315827eb128c8b9662049b7e4))
+
+### 🐛 Bug Fixes
+
+* **noji:** publish the rebuilt patch set ([3711412](https://github.com/gitmyasm/TEST-PATCHES/commit/37114120ca733f0e862fac2928f7e47cc5f3bc2e))
+
 ## [1.0.0-dev.106](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.105...v1.0.0-dev.106) (2026-12-13)
 
 ### ✨ New Features
