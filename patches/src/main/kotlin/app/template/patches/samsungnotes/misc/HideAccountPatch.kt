@@ -1,0 +1,26 @@
+package app.template.patches.samsungnotes.misc
+
+import app.morphe.patcher.Fingerprint
+import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.returnEarly
+import app.template.patches.samsungnotes.shared.Constants.COMPATIBILITY_NOTES
+
+private object IsSupportedAccountFingerprint : Fingerprint(
+    definingClass = "Lcom/samsung/android/support/senl/nt/base/common/util/DeviceUtils;",
+    name = "isSupportedAccount",
+    returnType = "Z",
+    parameters = listOf("Landroid/content/Context;"),
+)
+
+@Suppress("unused")
+val hideAccountPatch = bytecodePatch(
+    name = "Hide Samsung account features",
+    description = "Hides Samsung Cloud sync, sign-in, sharing, Galaxy AI and note locking.",
+    default = false,
+) {
+    compatibleWith(COMPATIBILITY_NOTES)
+
+    execute {
+        IsSupportedAccountFingerprint.method.returnEarly(false)
+    }
+}
