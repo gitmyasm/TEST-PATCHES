@@ -13,7 +13,7 @@ into [SM-PATCHES](https://github.com/gitmyasm/SM-PATCHES).
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0-dev.103](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.103)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**72 patches** across **10 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.104](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.104)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**69 patches** across **10 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ into [SM-PATCHES](https://github.com/gitmyasm/SM-PATCHES).
 | 2 | [**ClipBox**](PATCHES.md#clipbox-orgclipboxplayer) | 5 | `1.6.3.2` | [`org.clipbox.player`](https://play.google.com/store/apps/details?id=org.clipbox.player) |
 | 3 | [**Cool Mind**](PATCHES.md#cool-mind-mindmapmindcool) | 3 | `4.0.0` | [`mindmap.mind.cool`](https://play.google.com/store/apps/details?id=mindmap.mind.cool) |
 | 4 | [**Instant Mail**](PATCHES.md#instant-mail-comtemporaryemailpro) | 4 | `8.0.0` | [`com.temporary.email.pro`](https://play.google.com/store/apps/details?id=com.temporary.email.pro) |
-| 5 | [**Noji**](PATCHES.md#noji-comvedasappsflashcards) | 4 | `26.44.0` | [`com.vedasapps.flashcards`](https://play.google.com/store/apps/details?id=com.vedasapps.flashcards) |
+| 5 | [**Noji**](PATCHES.md#noji-comvedasappsflashcards) | 1 | `26.44.2` | [`com.vedasapps.flashcards`](https://play.google.com/store/apps/details?id=com.vedasapps.flashcards) |
 | 6 | [**Paytm**](PATCHES.md#paytm-netone97paytm) | 9 | `10.86.13` | [`net.one97.paytm`](https://play.google.com/store/apps/details?id=net.one97.paytm) |
 | 7 | [**Samsung Notes**](PATCHES.md#samsung-notes-comsamsungandroidappnotes) | 16 | `4.4.48.15` | [`com.samsung.android.app.notes`](https://play.google.com/store/apps/details?id=com.samsung.android.app.notes) |
 | 8 | [**Temp Mail**](PATCHES.md#temp-mail-comtempmail) | 7 | `4.12` | [`com.tempmail`](https://play.google.com/store/apps/details?id=com.tempmail) |
