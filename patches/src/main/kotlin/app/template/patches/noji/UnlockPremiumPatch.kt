@@ -8,13 +8,13 @@ import app.morphe.patcher.util.returnEarly
  *
  * `QEntitlement.isActive()` is a plain field getter in the bundled SDK
  * (`.locals 1`, `iget-boolean` + `return`), so it is replaced with `return true`.
- * The entitlement objects themselves are still built from the account's real
- * Qonversion payload: the entitlement id, dates, renew state, source and
- * product id are unchanged, and no purchase or account state is created.
+ * The entitlement objects are still built from the account's real Qonversion
+ * payload: id, dates, renew state, source and product id stay as the server sent
+ * them, and no purchase or account state is created.
  *
- * Not changed: server-side entitlements, the Qonversion remote config, receipt
- * validation, and any feature the backend authorises independently of the
- * entitlement state.
+ * Not changed: server-side entitlements, the Qonversion remote configuration,
+ * receipt validation, and any feature the backend authorises independently of
+ * the entitlement state.
  */
 @Suppress("unused")
 val unlockPremiumPatch = bytecodePatch(
