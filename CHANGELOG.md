@@ -1,3 +1,9 @@
+## [1.0.0-dev.103](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.102...v1.0.0-dev.103) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **samsungnotes:** Make SCloud notifyChange replacement non-fatal in Crash fixes ([5884769](https://github.com/gitmyasm/TEST-PATCHES/commit/5884769caac96f998f4ca5ede467afd3db9c0e4e))
+
 ## [1.0.0-dev.102](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.101...v1.0.0-dev.102) (2026-12-13)
 
 ### ✨ New Features

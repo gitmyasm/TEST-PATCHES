@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-13T09:41:18",
-  "description": "## [1.0.0-dev.102](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.101...v1.0.0-dev.102) (2026-12-13)\n\n### ✨ New Features\n\n* Port Samsung Notes patches from jibon-k (remove 'Patches by jibon-k' credit) ([3a1a10e](https://github.com/gitmyasm/TEST-PATCHES/commit/3a1a10ec99ee3fcc3512dc55f5e0844db6bc2075))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.102/patches-1.0.0-dev.102.mpp",
+  "created_at": "2026-12-13T10:26:15",
+  "description": "## [1.0.0-dev.103](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.102...v1.0.0-dev.103) (2026-12-13)\n\n### 🐛 Bug Fixes\n\n* **samsungnotes:** Make SCloud notifyChange replacement non-fatal in Crash fixes ([5884769](https://github.com/gitmyasm/TEST-PATCHES/commit/5884769caac96f998f4ca5ede467afd3db9c0e4e))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.103/patches-1.0.0-dev.103.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.102"
+  "version": "1.0.0-dev.103"
 }
