@@ -1,3 +1,9 @@
+## [1.0.0-dev.102](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.101...v1.0.0-dev.102) (2026-12-13)
+
+### ✨ New Features
+
+* Port Samsung Notes patches from jibon-k (remove 'Patches by jibon-k' credit) ([3a1a10e](https://github.com/gitmyasm/TEST-PATCHES/commit/3a1a10ec99ee3fcc3512dc55f5e0844db6bc2075))
+
 ## [1.0.0-dev.101](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.100...v1.0.0-dev.101) (2026-12-12)
 
 ### 🐛 Bug Fixes
