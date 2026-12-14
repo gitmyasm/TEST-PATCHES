@@ -41,7 +41,7 @@ object ModdedStartupLauncherFingerprint : Fingerprint(
  *   startup invoke.
  *
  * This patch stubs both methods (and keeps `VMRunner.invoke` returning `null`,
- * which the modded native library also did) so no `bin/ghost/*` code runs and
+ * which the modded native library also did) so no `bin/ghost` code runs and
  * no third-party native library is loaded. The Pairip Java checks stay stubbed
  * so the app remains launchable after the modder library is gone.
  *
