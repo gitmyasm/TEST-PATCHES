@@ -1,3 +1,13 @@
+## [1.0.0-dev.108](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.107...v1.0.0-dev.108) (2026-12-14)
+
+### ✨ New Features
+
+* **noji:** add patch that removes third-party startup markers ([f7b9f34](https://github.com/gitmyasm/TEST-PATCHES/commit/f7b9f342b373d158b073da90dbebbbea2bf2bd35))
+
+### 🐛 Bug Fixes
+
+* **noji:** close doc comment in the marker removal patch ([8774768](https://github.com/gitmyasm/TEST-PATCHES/commit/87747680805feeac16209a277ce80d6a6e0ee845))
+
 ## [1.0.0-dev.107](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.106...v1.0.0-dev.107) (2026-12-13)
 
 ### ⚠ BREAKING CHANGES

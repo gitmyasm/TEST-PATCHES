@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.107",
+  "version": "1.0.0-dev.108",
   "patches": [
     {
       "name": "Backup to folder",
@@ -1795,6 +1795,33 @@
           "targets": [
             {
               "version": "8.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove modder markers",
+      "description": "Removes the modded build's injected bin/ghost entry points and yrf library load without breaking launch. Does not delete unused files from the APK and does not touch app features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.vedasapps.flashcards",
+          "name": "Noji",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#6A1B9A",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.44.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
