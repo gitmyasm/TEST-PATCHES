@@ -71,7 +71,7 @@ private fun nopForcedLogoutCalls(
     expectedCount: Int,
     label: String,
 ) {
-    val instructions = method.implementation?.instructions
+    val instructions = method.implementation?.instructions?.toList()
         ?: throw PatchException("$label has no body")
 
     val indices = instructions.indices.filter { index ->
