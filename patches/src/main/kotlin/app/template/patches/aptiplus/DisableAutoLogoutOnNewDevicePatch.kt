@@ -3,7 +3,7 @@ package app.template.patches.aptiplus
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
-import com.android.tools.smali.dexlib2.iface.Method
+import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 
@@ -66,7 +66,7 @@ val disableAutoLogoutOnNewDevicePatch = patch(
  * untouched; nothing else in the method changes.
  */
 private fun nopForcedLogoutCalls(
-    method: Method,
+    method: MutableMethod,
     definingClass: String,
     expectedCount: Int,
     label: String,
