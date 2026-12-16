@@ -76,3 +76,29 @@ object ForceUpdateDialogFingerprint : Fingerprint(
     returnType = "V",
     parameters = listOf("Lco/classplus/app/data/model/base/ForceUpdateModel\$ForceUpdate;"),
 )
+
+/**
+ * Offline-download expiry limit. Returns the server-configured
+ * `offlineCheckMaxHours` (default 86400000 ms = 24 h) from SharedPreferences.
+ * Every enforcement site reads through here.
+ */
+object OfflineCheckMaxHoursFingerprint : Fingerprint(
+    definingClass = "Lco/classplus/app/data/DataManager;",
+    name = "getOfflineCheckMaxHours",
+    isStatic = false,
+    returnType = "J",
+    parameters = emptyList(),
+)
+
+/**
+ * Stores the server's blocked-packages list to SharedPreferences
+ * (`PREF_KEY_BLOCKED_PACKAGES` / `packages`). All fetch results funnel here
+ * before players read it to block matching installed apps.
+ */
+object BlockedPackagesStoreFingerprint : Fingerprint(
+    definingClass = "Lco/classplus/app/ui/base/m;",
+    name = "xd",
+    isStatic = false,
+    returnType = "V",
+    parameters = listOf("Ljava/util/ArrayList;"),
+)
