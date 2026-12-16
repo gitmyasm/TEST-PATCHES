@@ -104,6 +104,20 @@ object BlockedPackagesStoreFingerprint : Fingerprint(
 )
 
 /**
+ * Base directory for ExoPlayer offline downloads. Returns app-private
+ * storage (`getExternalFilesDir(null)`), so downloaded videos land in
+ * restricted app storage. Redirecting this sends downloads to a public
+ * folder instead.
+ */
+object DownloadBasePathFingerprint : Fingerprint(
+    definingClass = "Lco/classplus/app/ClassplusApplication;",
+    name = "q",
+    isStatic = false,
+    returnType = "Ljava/io/File;",
+    parameters = emptyList(),
+)
+
+/**
  * Returns the ANDROID_ID (`Settings.Secure.getString("android_id")`).
  * NetworkSingleton calls this to set the `Device-Id` HTTP header on every
  * API request — that is the device ID the server sees.
