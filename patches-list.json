@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.111",
+  "version": "1.0.0-dev.112",
   "patches": [
     {
       "name": "Backup to folder",
@@ -2075,6 +2075,35 @@
           "targets": [
             {
               "version": "4.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Spoof Device ID",
+      "description": "Spoofs the Device ID (ANDROID_ID) sent as the `Device-Id` HTTP header on every API request. IMEI, Wi-Fi MAC, Build.SERIAL and Advertising ID are not read by this app, so they cannot be spoofed. The Device-Details header is built inline and is not covered.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "co.april2019.apti",
+          "name": "APTI PLUS",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1976D2",
+          "signatures": [
+            "d78130ea66f32c282c164b03329d79fd40746c3c541ce2018516441c18d224b4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.0.9",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

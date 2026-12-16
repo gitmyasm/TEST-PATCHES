@@ -1,3 +1,9 @@
+## [1.0.0-dev.112](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.111...v1.0.0-dev.112) (2026-12-16)
+
+### ✨ New Features
+
+* Add APTI PLUS spoof device ID patch ([440f761](https://github.com/gitmyasm/TEST-PATCHES/commit/440f7611e631613a855a57b33f74f14aff866346))
+
 ## [1.0.0-dev.111](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.110...v1.0.0-dev.111) (2026-12-16)
 
 ### ✨ New Features
