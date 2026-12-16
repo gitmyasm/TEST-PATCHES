@@ -1,3 +1,9 @@
+## [1.0.0-dev.110](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.109...v1.0.0-dev.110) (2026-12-16)
+
+### ✨ New Features
+
+* Add APTI PLUS root/emulator bypass and force-update disable patches ([d805806](https://github.com/gitmyasm/TEST-PATCHES/commit/d805806e7d3aa402056c174a8a1232b3de93ab6f))
+
 ## [1.0.0-dev.109](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.108...v1.0.0-dev.109) (2026-12-16)
 
 ### ✨ New Features

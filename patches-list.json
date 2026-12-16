@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.109",
+  "version": "1.0.0-dev.110",
   "patches": [
     {
       "name": "Backup to folder",
@@ -283,6 +283,35 @@
       "options": []
     },
     {
+      "name": "Bypass Root / Emulator Check",
+      "description": "Skips the \"This app don't work with emulator or rooted device\" block. Root/emulator detection itself is not changed, and nothing server-side is affected.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "co.april2019.apti",
+          "name": "APTI PLUS",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1976D2",
+          "signatures": [
+            "d78130ea66f32c282c164b03329d79fd40746c3c541ce2018516441c18d224b4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.0.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Bypass Root Detection",
       "description": "Bypasses a local Paytm OAuth rooted-device check.",
       "default": true,
@@ -474,6 +503,35 @@
     {
       "name": "Disable Auto Logout on New Device",
       "description": "Prevents the app from automatically logging you out (\"You have been logged out\") when the refresh token is rejected, e.g. after signing in on a new device. Manual logout from Settings still works. Server-side session rules are not changed: online requests may still fail if the server rejects the token.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "co.april2019.apti",
+          "name": "APTI PLUS",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1976D2",
+          "signatures": [
+            "d78130ea66f32c282c164b03329d79fd40746c3c541ce2018516441c18d224b4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.0.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Force Update",
+      "description": "Suppresses the force-update dialog and in-app-update prompt when the server says a new version is required. The server-side update decision is not changed — online features may still require a real update.",
       "default": true,
       "category": null,
       "compatiblePackages": [
