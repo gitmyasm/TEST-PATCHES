@@ -1,3 +1,14 @@
+## [1.0.0-dev.109](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.108...v1.0.0-dev.109) (2026-12-16)
+
+### ✨ New Features
+
+* Add APTI PLUS patches ([5f1b44e](https://github.com/gitmyasm/TEST-PATCHES/commit/5f1b44e33c9d112a76452af0c8c09997927ddd48))
+
+### 🐛 Bug Fixes
+
+* Materialize instruction list in APTI PLUS patch ([c0b1004](https://github.com/gitmyasm/TEST-PATCHES/commit/c0b1004980cf359d89dd3e29b2e1c2255529b44a))
+* Use MutableMethod receiver in APTI PLUS patch ([a976b3c](https://github.com/gitmyasm/TEST-PATCHES/commit/a976b3cfd7819b53f9822d00bd1084172c29ad88))
+
 ## [1.0.0-dev.108](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.107...v1.0.0-dev.108) (2026-12-14)
 
 ### ✨ New Features

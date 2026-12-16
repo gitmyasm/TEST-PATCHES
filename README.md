@@ -13,20 +13,21 @@ into [SM-PATCHES](https://github.com/gitmyasm/SM-PATCHES).
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0-dev.108](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.108)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**71 patches** across **10 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.109](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.109)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**72 patches** across **11 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Bangla Keyboard**](PATCHES.md#bangla-keyboard-combanglakeyboardforandroid) | 3 | `17.7.6` | [`com.bangla.keyboard.for.android`](https://play.google.com/store/apps/details?id=com.bangla.keyboard.for.android) |
-| 2 | [**ClipBox**](PATCHES.md#clipbox-orgclipboxplayer) | 5 | `1.6.3.2` | [`org.clipbox.player`](https://play.google.com/store/apps/details?id=org.clipbox.player) |
-| 3 | [**Cool Mind**](PATCHES.md#cool-mind-mindmapmindcool) | 3 | `4.0.0` | [`mindmap.mind.cool`](https://play.google.com/store/apps/details?id=mindmap.mind.cool) |
-| 4 | [**Instant Mail**](PATCHES.md#instant-mail-comtemporaryemailpro) | 4 | `8.0.0` | [`com.temporary.email.pro`](https://play.google.com/store/apps/details?id=com.temporary.email.pro) |
-| 5 | [**Noji**](PATCHES.md#noji-comvedasappsflashcards) | 3 | `26.44.2` | [`com.vedasapps.flashcards`](https://play.google.com/store/apps/details?id=com.vedasapps.flashcards) |
-| 6 | [**Paytm**](PATCHES.md#paytm-netone97paytm) | 9 | `10.86.13` | [`net.one97.paytm`](https://play.google.com/store/apps/details?id=net.one97.paytm) |
-| 7 | [**Samsung Notes**](PATCHES.md#samsung-notes-comsamsungandroidappnotes) | 16 | `4.4.48.15` | [`com.samsung.android.app.notes`](https://play.google.com/store/apps/details?id=com.samsung.android.app.notes) |
-| 8 | [**Temp Mail**](PATCHES.md#temp-mail-comtempmail) | 7 | `4.12` | [`com.tempmail`](https://play.google.com/store/apps/details?id=com.tempmail) |
-| 9 | [**WPS Office**](PATCHES.md#wps-office-cnwpsmoffice_eng) | 19 | `26.11.1`, `26.11.2` | [`cn.wps.moffice_eng`](https://play.google.com/store/apps/details?id=cn.wps.moffice_eng) |
-| 10 | [**Xmind**](PATCHES.md#xmind-netxminddoughnut) | 2 | `27.01.05470` | [`net.xmind.doughnut`](https://play.google.com/store/apps/details?id=net.xmind.doughnut) |
+| 1 | [**APTI PLUS**](PATCHES.md#apti-plus-coapril2019apti) | 1 | `1.18.0.9` | [`co.april2019.apti`](https://play.google.com/store/apps/details?id=co.april2019.apti) |
+| 2 | [**Bangla Keyboard**](PATCHES.md#bangla-keyboard-combanglakeyboardforandroid) | 3 | `17.7.6` | [`com.bangla.keyboard.for.android`](https://play.google.com/store/apps/details?id=com.bangla.keyboard.for.android) |
+| 3 | [**ClipBox**](PATCHES.md#clipbox-orgclipboxplayer) | 5 | `1.6.3.2` | [`org.clipbox.player`](https://play.google.com/store/apps/details?id=org.clipbox.player) |
+| 4 | [**Cool Mind**](PATCHES.md#cool-mind-mindmapmindcool) | 3 | `4.0.0` | [`mindmap.mind.cool`](https://play.google.com/store/apps/details?id=mindmap.mind.cool) |
+| 5 | [**Instant Mail**](PATCHES.md#instant-mail-comtemporaryemailpro) | 4 | `8.0.0` | [`com.temporary.email.pro`](https://play.google.com/store/apps/details?id=com.temporary.email.pro) |
+| 6 | [**Noji**](PATCHES.md#noji-comvedasappsflashcards) | 3 | `26.44.2` | [`com.vedasapps.flashcards`](https://play.google.com/store/apps/details?id=com.vedasapps.flashcards) |
+| 7 | [**Paytm**](PATCHES.md#paytm-netone97paytm) | 9 | `10.86.13` | [`net.one97.paytm`](https://play.google.com/store/apps/details?id=net.one97.paytm) |
+| 8 | [**Samsung Notes**](PATCHES.md#samsung-notes-comsamsungandroidappnotes) | 16 | `4.4.48.15` | [`com.samsung.android.app.notes`](https://play.google.com/store/apps/details?id=com.samsung.android.app.notes) |
+| 9 | [**Temp Mail**](PATCHES.md#temp-mail-comtempmail) | 7 | `4.12` | [`com.tempmail`](https://play.google.com/store/apps/details?id=com.tempmail) |
+| 10 | [**WPS Office**](PATCHES.md#wps-office-cnwpsmoffice_eng) | 19 | `26.11.1`, `26.11.2` | [`cn.wps.moffice_eng`](https://play.google.com/store/apps/details?id=cn.wps.moffice_eng) |
+| 11 | [**Xmind**](PATCHES.md#xmind-netxminddoughnut) | 2 | `27.01.05470` | [`net.xmind.doughnut`](https://play.google.com/store/apps/details?id=net.xmind.doughnut) |
 <!-- PATCHES_END -->
 
 ## Cloud reversing (no local tools needed)

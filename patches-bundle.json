@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T04:06:00",
-  "description": "## [1.0.0-dev.108](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.107...v1.0.0-dev.108) (2026-12-14)\n\n### ✨ New Features\n\n* **noji:** add patch that removes third-party startup markers ([f7b9f34](https://github.com/gitmyasm/TEST-PATCHES/commit/f7b9f342b373d158b073da90dbebbbea2bf2bd35))\n\n### 🐛 Bug Fixes\n\n* **noji:** close doc comment in the marker removal patch ([8774768](https://github.com/gitmyasm/TEST-PATCHES/commit/87747680805feeac16209a277ce80d6a6e0ee845))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.108/patches-1.0.0-dev.108.mpp",
+  "created_at": "2026-12-16T07:34:37",
+  "description": "## [1.0.0-dev.109](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.108...v1.0.0-dev.109) (2026-12-16)\n\n### ✨ New Features\n\n* Add APTI PLUS patches ([5f1b44e](https://github.com/gitmyasm/TEST-PATCHES/commit/5f1b44e33c9d112a76452af0c8c09997927ddd48))\n\n### 🐛 Bug Fixes\n\n* Materialize instruction list in APTI PLUS patch ([c0b1004](https://github.com/gitmyasm/TEST-PATCHES/commit/c0b1004980cf359d89dd3e29b2e1c2255529b44a))\n* Use MutableMethod receiver in APTI PLUS patch ([a976b3c](https://github.com/gitmyasm/TEST-PATCHES/commit/a976b3cfd7819b53f9822d00bd1084172c29ad88))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.109/patches-1.0.0-dev.109.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.108"
+  "version": "1.0.0-dev.109"
 }
