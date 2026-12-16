@@ -1,7 +1,44 @@
 package app.template.patches.aptiplus
 
+import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.booleanOption
+import app.morphe.patcher.util.proxy.mutableTypes.MutableClass
+import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
+import com.android.tools.smali.dexlib2.builder.MutableMethodImplementation
+import com.android.tools.smali.dexlib2.immutable.ImmutableMethod
+
+private fun guard(ok: Boolean, message: String) {
+    if (!ok) throw PatchException("APTI PLUS redirect downloads structural check failed: $message")
+}
+
+private fun MutableMethod.replaceWithCleanBody(
+    owner: MutableClass,
+    registerCount: Int,
+    label: String,
+    smaliBody: String,
+): MutableMethod {
+    guard(
+        registerCount > parameters.size,
+        "$label register count $registerCount for ${parameters.size} parameters",
+    )
+
+    val cleanMethod = ImmutableMethod(
+        definingClass,
+        name,
+        parameters,
+        returnType,
+        accessFlags,
+        annotations,
+        hiddenApiRestrictions,
+        MutableMethodImplementation(registerCount),
+    ).toMutable()
+
+    cleanMethod.addInstructions(0, smaliBody.trimIndent())
+    owner.methods.remove(this)
+    owner.methods.add(cleanMethod)
+    return cleanMethod
+}
 
 /**
  * Redirects APTI PLUS's offline video downloads from app-private storage to the
