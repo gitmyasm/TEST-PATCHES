@@ -1,3 +1,9 @@
+## [1.0.0-dev.111](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.110...v1.0.0-dev.111) (2026-12-16)
+
+### ✨ New Features
+
+* Add APTI PLUS offline-expiry disable and blocked-packages disable patches ([fc0a62f](https://github.com/gitmyasm/TEST-PATCHES/commit/fc0a62f22e7a1704a52a1a5d66711feb9142a568))
+
 ## [1.0.0-dev.110](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.109...v1.0.0-dev.110) (2026-12-16)
 
 ### ✨ New Features

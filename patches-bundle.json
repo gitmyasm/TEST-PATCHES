@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-16T12:48:02",
-  "description": "## [1.0.0-dev.110](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.109...v1.0.0-dev.110) (2026-12-16)\n\n### ✨ New Features\n\n* Add APTI PLUS root/emulator bypass and force-update disable patches ([d805806](https://github.com/gitmyasm/TEST-PATCHES/commit/d805806e7d3aa402056c174a8a1232b3de93ab6f))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.110/patches-1.0.0-dev.110.mpp",
+  "created_at": "2026-12-16T13:01:27",
+  "description": "## [1.0.0-dev.111](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.110...v1.0.0-dev.111) (2026-12-16)\n\n### ✨ New Features\n\n* Add APTI PLUS offline-expiry disable and blocked-packages disable patches ([fc0a62f](https://github.com/gitmyasm/TEST-PATCHES/commit/fc0a62f22e7a1704a52a1a5d66711feb9142a568))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.111/patches-1.0.0-dev.111.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.110"
+  "version": "1.0.0-dev.111"
 }

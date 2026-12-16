@@ -13,11 +13,11 @@ into [SM-PATCHES](https://github.com/gitmyasm/SM-PATCHES).
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0-dev.110](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.110)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**74 patches** across **11 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.111](https://github.com/gitmyasm/TEST-PATCHES/releases/tag/v1.0.0-dev.111)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**76 patches** across **11 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**APTI PLUS**](PATCHES.md#apti-plus-coapril2019apti) | 3 | `1.18.0.9` | [`co.april2019.apti`](https://play.google.com/store/apps/details?id=co.april2019.apti) |
+| 1 | [**APTI PLUS**](PATCHES.md#apti-plus-coapril2019apti) | 5 | `1.18.0.9` | [`co.april2019.apti`](https://play.google.com/store/apps/details?id=co.april2019.apti) |
 | 2 | [**Bangla Keyboard**](PATCHES.md#bangla-keyboard-combanglakeyboardforandroid) | 3 | `17.7.6` | [`com.bangla.keyboard.for.android`](https://play.google.com/store/apps/details?id=com.bangla.keyboard.for.android) |
 | 3 | [**ClipBox**](PATCHES.md#clipbox-orgclipboxplayer) | 5 | `1.6.3.2` | [`org.clipbox.player`](https://play.google.com/store/apps/details?id=org.clipbox.player) |
 | 4 | [**Cool Mind**](PATCHES.md#cool-mind-mindmapmindcool) | 3 | `4.0.0` | [`mindmap.mind.cool`](https://play.google.com/store/apps/details?id=mindmap.mind.cool) |

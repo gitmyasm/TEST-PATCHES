@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.110",
+  "version": "1.0.0-dev.111",
   "patches": [
     {
       "name": "Backup to folder",
@@ -530,8 +530,66 @@
       "options": []
     },
     {
+      "name": "Disable Blocked-packages Check",
+      "description": "Stops the app from storing the server's blocked-packages list, so video and live playback no longer checks for matching installed apps (e.g. screen recorders). The server-side list is not changed.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "co.april2019.apti",
+          "name": "APTI PLUS",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1976D2",
+          "signatures": [
+            "d78130ea66f32c282c164b03329d79fd40746c3c541ce2018516441c18d224b4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.0.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable Force Update",
       "description": "Suppresses the force-update dialog and in-app-update prompt when the server says a new version is required. The server-side update decision is not changed — online features may still require a real update.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "co.april2019.apti",
+          "name": "APTI PLUS",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1976D2",
+          "signatures": [
+            "d78130ea66f32c282c164b03329d79fd40746c3c541ce2018516441c18d224b4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.0.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Offline-download Expiry",
+      "description": "Stops the app from auto-deleting downloaded content after the offline check window, and avoids the offline-deletion logout path. The server-side offline limit is not changed.",
       "default": true,
       "category": null,
       "compatiblePackages": [
