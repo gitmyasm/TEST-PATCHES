@@ -102,3 +102,16 @@ object BlockedPackagesStoreFingerprint : Fingerprint(
     returnType = "V",
     parameters = listOf("Ljava/util/ArrayList;"),
 )
+
+/**
+ * Returns the ANDROID_ID (`Settings.Secure.getString("android_id")`).
+ * NetworkSingleton calls this to set the `Device-Id` HTTP header on every
+ * API request — that is the device ID the server sees.
+ */
+object SpoofDeviceIdFingerprint : Fingerprint(
+    definingClass = "Lco/classplus/app/ClassplusApplication;",
+    name = "o",
+    isStatic = true,
+    returnType = "Ljava/lang/String;",
+    parameters = emptyList(),
+)
