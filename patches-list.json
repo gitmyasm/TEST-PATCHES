@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.112",
+  "version": "1.0.0-dev.113",
   "patches": [
     {
       "name": "Backup to folder",
@@ -2087,7 +2087,7 @@
     },
     {
       "name": "Spoof Device ID",
-      "description": "Spoofs the Device ID (ANDROID_ID) sent as the `Device-Id` HTTP header on every API request. IMEI, Wi-Fi MAC, Build.SERIAL and Advertising ID are not read by this app, so they cannot be spoofed. The Device-Details header is built inline and is not covered.",
+      "description": "Spoofs the Device ID (ANDROID_ID) sent as the `Device-Id` HTTP header on every API request. Enter your own device ID below (default: spoofed_device_id). IMEI, Wi-Fi MAC, Build.SERIAL and Advertising ID are not read by this app, so they cannot be spoofed. The Device-Details header is built inline and is not covered.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -2112,7 +2112,17 @@
           ]
         }
       ],
-      "options": []
+      "options": [
+        {
+          "key": "deviceId",
+          "title": "Device ID",
+          "description": "Custom device ID sent as the `Device-Id` HTTP header on every API request. Leave empty to use the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "spoofed_device_id",
+          "values": null
+        }
+      ]
     },
     {
       "name": "System file picker",

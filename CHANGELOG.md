@@ -1,3 +1,9 @@
+## [1.0.0-dev.113](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.112...v1.0.0-dev.113) (2026-12-16)
+
+### ✨ New Features
+
+* APTI PLUS spoof device ID now uses custom string option ([35ed98b](https://github.com/gitmyasm/TEST-PATCHES/commit/35ed98bcf65bcd88c80a3d0c37bdb6c0861b7c77))
+
 ## [1.0.0-dev.112](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.111...v1.0.0-dev.112) (2026-12-16)
 
 ### ✨ New Features
