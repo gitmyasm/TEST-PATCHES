@@ -48,3 +48,31 @@ object SyncRefreshTokenFingerprint : Fingerprint(
     returnType = "V",
     parameters = listOf("Landroid/os/Bundle;", "Ljava/lang/String;"),
 )
+
+/**
+ * Emulator / root / BlueStacks block. `m.ld(Context)` ORs together kd()
+ * (build fingerprint/model/manufacturer emulator indicators), nd() (test-keys,
+ * Superuser.apk, /system/xbin/su) and yd() (legacy BlueStacks folder marker).
+ * Called from m.onCreate() to show the closing "This app don't work with
+ * emulator or rooted device" dialog.
+ */
+object RootEmulatorBlockFingerprint : Fingerprint(
+    definingClass = "Lco/classplus/app/ui/base/m;",
+    name = "ld",
+    isStatic = false,
+    returnType = "Z",
+    parameters = emptyList(),
+)
+
+/**
+ * Force-update prompt trigger. `LoginLandingActivity.gf(ForceUpdate)` shows
+ * either a Play in-app update flow or the "update" dialog when the server says
+ * a new version is required.
+ */
+object ForceUpdateDialogFingerprint : Fingerprint(
+    definingClass = "Lco/classplus/app/ui/common/loginV2/LoginLandingActivity;",
+    name = "gf",
+    isStatic = false,
+    returnType = "V",
+    parameters = listOf("Lco/classplus/app/data/model/base/ForceUpdateModel\$ForceUpdate;"),
+)
