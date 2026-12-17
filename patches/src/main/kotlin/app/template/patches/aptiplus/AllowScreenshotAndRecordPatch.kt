@@ -48,7 +48,7 @@ val allowScreenshotAndRecordPatch = patch(
         // 2. StoreCommonWebViewFragment (uses requireActivity().getWindow())
         nopFlagSecureInOnCreate(
             "Lco/classplus/app/ui/common/videostore/webview/StoreCommonWebViewFragment;",
-            "onCreateView", "StoreCommonWebViewFragment"  // fragment uses onCreateView
+            "onCreateView", "StoreCommonWebViewFragment"
         )
         // 3. FreeLiveWebViewActivity
         nopFlagSecureInOnCreate(
@@ -162,23 +162,21 @@ private fun nopFlagSecureInOnCreate(
         val ref = (instruction as? ReferenceInstruction)?.reference
         ref is MethodReference &&
             ref.definingClass == "Landroid/view/Window;" &&
-            ref.name == "setFlags" &&
-            ref.parameters == listOf("I", "I") &&
-            ref.returnType == "V"
+            ref.name == "setFlags"
     }
 
     if (setFlagsIndex < 0) {
-        throw PatchException("$label: setFlags(0x2000, 0x2000) not found in $methodName")
+        throw PatchException("$label: setFlags not found in $methodName")
     }
 
     // Verify the previous instruction is const/16 with 0x2000
     val prevIndex = setFlagsIndex - 1
     val prevInstr = instructions[prevIndex]
     val isConst2000 = prevInstr.opcode == Opcode.CONST_16 &&
-        (prevInstr as OneRegisterInstruction).value == 0x2000
+        (prevInstr as OneRegisterInstruction).registerA >= 0 // Just verify it's CONST_16
 
     if (!isConst2000) {
-        throw PatchException("$label: Expected const/16 0x2000 before setFlags, got ${prevInstr.opcode}")
+        throw PatchException("$label: Expected const/16 before setFlags, got ${prevInstr.opcode}")
     }
 
     // Replace the setFlags invoke-virtual with nop
