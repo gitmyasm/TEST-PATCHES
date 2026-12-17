@@ -1,10 +1,10 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.116",
+  "version": "1.0.0-dev.117",
   "patches": [
     {
       "name": "Allow Screenshot & Screen Record",
-      "description": "Allows screenshots and screen recording on all app screens by adding android:allowScreenCapture=\"true\" to the manifest. The app sets FLAG_SECURE on 18 activities (video, live, PDF, webview) which blocks capture; this manifest flag overrides all of them at once.",
+      "description": "Allows screenshots and screen recording on all app screens by disabling FLAG_SECURE in 18 activities (video, live, PDF, webview, test). Works on Android 13+ — no manifest change needed.",
       "default": true,
       "category": null,
       "compatiblePackages": [

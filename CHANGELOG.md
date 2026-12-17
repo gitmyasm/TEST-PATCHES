@@ -1,3 +1,10 @@
+## [1.0.0-dev.117](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.116...v1.0.0-dev.117) (2026-12-17)
+
+### 🐛 Bug Fixes
+
+* AllowScreenshotAndRecordPatch - fix MethodReference API usage ([54ff6a4](https://github.com/gitmyasm/TEST-PATCHES/commit/54ff6a4c86db5db6fa3d8ec68ea22ffa2959edee))
+* APTI PLUS Allow Screenshot & Screen Record - bytecode patch for API 33 ([0898d6a](https://github.com/gitmyasm/TEST-PATCHES/commit/0898d6a122da97019a9c4091e7364bf54297a4fb))
+
 ## [1.0.0-dev.116](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.115...v1.0.0-dev.116) (2026-12-17)
 
 ### 🐛 Bug Fixes
