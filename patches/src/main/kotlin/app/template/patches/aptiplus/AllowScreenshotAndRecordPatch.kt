@@ -1,6 +1,12 @@
 package app.template.patches.aptiplus
 
 import app.morphe.patcher.patch.resourcePatch
+import org.w3c.dom.Element
+
+private fun Element.elements(tag: String): List<Element> {
+    val nodes = getElementsByTagName(tag)
+    return (0 until nodes.length).map { nodes.item(it) as Element }
+}
 
 /**
  * Allows screenshots and screen recording across the entire app.
