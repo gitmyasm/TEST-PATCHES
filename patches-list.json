@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.113",
+  "version": "1.0.0-dev.114",
   "patches": [
     {
       "name": "Backup to folder",
@@ -1756,6 +1756,35 @@
           }
         }
       ]
+    },
+    {
+      "name": "Redirect Offline Downloads to Download/APTI",
+      "description": "Saves offline videos to /storage/emulated/0/Download/APTI/ instead of app-private restricted storage. Use the app's existing offline download feature — this patch only changes where files are saved. May require 'All files access' permission on Android 10+.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "co.april2019.apti",
+          "name": "APTI PLUS",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1976D2",
+          "signatures": [
+            "d78130ea66f32c282c164b03329d79fd40746c3c541ce2018516441c18d224b4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.0.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
     },
     {
       "name": "Remove Ads",

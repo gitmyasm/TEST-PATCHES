@@ -1,3 +1,15 @@
+## [1.0.0-dev.114](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.113...v1.0.0-dev.114) (2026-12-17)
+
+### ✨ New Features
+
+* Add APTI PLUS redirect offline downloads to Download/APTI patch ([8c83866](https://github.com/gitmyasm/TEST-PATCHES/commit/8c838660db4b12d47e1c36010cb1b32d63898710))
+
+### 🐛 Bug Fixes
+
+* Add InstructionExtensions.addInstructions import ([613493c](https://github.com/gitmyasm/TEST-PATCHES/commit/613493c736b84bbabf8d7c0ce9715bab887399de))
+* Add replaceWithCleanBody helper and ImmutableMethod import ([d32cd64](https://github.com/gitmyasm/TEST-PATCHES/commit/d32cd6428ce5671590bcf78954da3d68d10ff3b1))
+* Import toMutable from MutableMethod.Companion ([749052c](https://github.com/gitmyasm/TEST-PATCHES/commit/749052c64d4915037f2fc7ef6c7b742b84034413))
+
 ## [1.0.0-dev.113](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.112...v1.0.0-dev.113) (2026-12-16)
 
 ### ✨ New Features
