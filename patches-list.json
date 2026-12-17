@@ -1,7 +1,36 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.114",
+  "version": "1.0.0-dev.115",
   "patches": [
+    {
+      "name": "Allow Screenshot & Screen Record",
+      "description": "Allows screenshots and screen recording on all app screens by adding android:allowScreenCapture=\"true\" to the manifest. The app sets FLAG_SECURE on 18 activities (video, live, PDF, webview) which blocks capture; this manifest flag overrides all of them at once.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "co.april2019.apti",
+          "name": "APTI PLUS",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1976D2",
+          "signatures": [
+            "d78130ea66f32c282c164b03329d79fd40746c3c541ce2018516441c18d224b4"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.0.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Backup to folder",
       "description": "Adds a Local backup row to the bottom of the side menu: backs up changed notes as .sdocx files to a folder you choose (any folder, including SD card or a synced folder).",

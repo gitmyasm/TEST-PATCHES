@@ -1,3 +1,13 @@
+## [1.0.0-dev.115](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.114...v1.0.0-dev.115) (2026-12-17)
+
+### ✨ New Features
+
+* Add APTI PLUS allow screenshot and screen record patch ([0b40069](https://github.com/gitmyasm/TEST-PATCHES/commit/0b40069fc805bc1d41bd583c2522e675d016ff97))
+
+### 🐛 Bug Fixes
+
+* Add elements() helper for manifest patch ([f6901fa](https://github.com/gitmyasm/TEST-PATCHES/commit/f6901fa0e3724b98eac8694daa66d797dc41301b))
+
 ## [1.0.0-dev.114](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.113...v1.0.0-dev.114) (2026-12-17)
 
 ### ✨ New Features
