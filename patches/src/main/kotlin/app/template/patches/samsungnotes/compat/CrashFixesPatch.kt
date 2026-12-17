@@ -104,6 +104,7 @@ val crashFixesPatch = bytecodePatch(
 
         // Samsung Cloud's settings library tells the cloud's settings screen about sync progress. On a Samsung phone
         // that provider is the official Notes', closed to other apps: the SecurityException would crash the sync.
+        // This library is only present on Samsung devices; on other devices (Xiaomi, etc.) it's absent, so we skip silently.
         var notifies = 0
         classDefForEach { classDef ->
             if (!classDef.type.startsWith(SCLOUD_LIB)) return@classDefForEach
@@ -127,8 +128,7 @@ val crashFixesPatch = bytecodePatch(
                 }
             }
         }
-        // Non-fatal: this only guards Samsung Cloud sync on Samsung phones. On other
-        // devices (or if another copy of this patch already replaced the calls) there
-        // may be nothing to replace — skipping is correct, not an error.
+        // Optional fix: Samsung Cloud sync library only exists on Samsung phones. On non-Samsung devices
+        // (Xiaomi, etc.) the library is absent, so notifies == 0 is expected and we skip silently.
     }
 }
