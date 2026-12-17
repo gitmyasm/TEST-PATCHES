@@ -1,3 +1,9 @@
+## [1.0.0-dev.116](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.115...v1.0.0-dev.116) (2026-12-17)
+
+### 🐛 Bug Fixes
+
+* Samsung Notes CrashFixes - make Samsung Cloud sync fix truly optional for non-Samsung devices ([96b4bdf](https://github.com/gitmyasm/TEST-PATCHES/commit/96b4bdf1725d923599f881e11474b8829901a224))
+
 ## [1.0.0-dev.115](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.114...v1.0.0-dev.115) (2026-12-17)
 
 ### ✨ New Features
