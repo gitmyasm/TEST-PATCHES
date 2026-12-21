@@ -1,3 +1,9 @@
+## [1.0.0-dev.119](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.118...v1.0.0-dev.119) (2026-12-21)
+
+### ✨ New Features
+
+* Add StudyDaily patches ([5a21dbc](https://github.com/gitmyasm/TEST-PATCHES/commit/5a21dbc832b3f2d344f8a5c0532efb7ca1ab8409))
+
 ## [1.0.0-dev.118](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.117...v1.0.0-dev.118) (2026-12-21)
 
 ### ✨ New Features

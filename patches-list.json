@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.118",
+  "version": "1.0.0-dev.119",
   "patches": [
     {
       "name": "Allow Screenshot & Screen Record",
@@ -247,6 +247,33 @@
           "targets": [
             {
               "version": "10.86.13",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Bypass License Check",
+      "description": "Makes Pairip's local installer check always report success by returning true from LicenseClient.performLocalInstallerCheck(). This stops the 'download from Google Play' store prompt that appears on re-signed/sideloaded builds.\n\nNot changed: RevenueCat entitlement checks (in the Dart/libapp.so layer), server-side subscription state, receipt validation, or backend-authorised features. Does not create a purchase or change account state.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.studydaily",
+          "name": "StudyDaily",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.2.13",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1881,7 +1908,7 @@
           "packageName": "app.studydaily",
           "name": "StudyDaily",
           "description": null,
-          "apkFileType": null,
+          "apkFileType": "APKS",
           "appIconColor": "#FF0045",
           "signatures": null,
           "formFactor": "MOBILE",
@@ -2045,7 +2072,7 @@
           "packageName": "app.studydaily",
           "name": "StudyDaily",
           "description": null,
-          "apkFileType": null,
+          "apkFileType": "APKS",
           "appIconColor": "#FF0045",
           "signatures": null,
           "formFactor": "MOBILE",
@@ -2444,33 +2471,6 @@
           "targets": [
             {
               "version": "26.44.2",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Unlock Premium",
-      "description": "Makes Pairip's local licence check always report success by returning true from LicenseClient.isLocalCheckPassed().\n\nNot changed: RevenueCat entitlement checks (in the Dart/libapp.so layer), server-side subscription state, receipt validation, or backend-authorised features. Does not create a purchase or change account state.",
-      "default": false,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "app.studydaily",
-          "name": "StudyDaily",
-          "description": null,
-          "apkFileType": null,
-          "appIconColor": "#FF0045",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "1.2.13",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
