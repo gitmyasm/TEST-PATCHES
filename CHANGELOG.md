@@ -1,3 +1,9 @@
+## [1.0.0-dev.120](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.119...v1.0.0-dev.120) (2026-12-21)
+
+### ✨ New Features
+
+* **studydaily:** add Unlock Premium patch ([1c129c4](https://github.com/gitmyasm/TEST-PATCHES/commit/1c129c41a29ce622779b2063bd5b66c2eb8d555b))
+
 ## [1.0.0-dev.119](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.118...v1.0.0-dev.119) (2026-12-21)
 
 ### ✨ New Features

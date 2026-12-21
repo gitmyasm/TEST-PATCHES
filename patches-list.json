@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.119",
+  "version": "1.0.0-dev.120",
   "patches": [
     {
       "name": "Allow Screenshot & Screen Record",
@@ -2471,6 +2471,33 @@
           "targets": [
             {
               "version": "26.44.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Unlocks StudyDaily premium by making RevenueCat's EntitlementInfo.toMap() always report isActive=true.\n\nNot changed: server-side entitlements, RevenueCat remote config, receipt validation, or backend-authorised features. Does not create a purchase or change account state.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.studydaily",
+          "name": "StudyDaily",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.2.13",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
