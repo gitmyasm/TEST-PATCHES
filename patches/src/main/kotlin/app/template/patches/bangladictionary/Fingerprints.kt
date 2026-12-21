@@ -19,7 +19,7 @@ object AppLovinSdkInitializeFingerprint : Fingerprint(
     returnType = "V",
     parameters = listOf(
         "Lcom/applovin/sdk/AppLovinSdkInitializationConfiguration;",
-        "Lcom/applovin/sdk/AppLovinSdk$SdkInitializationListener;",
+        "Lcom/applovin/sdk/AppLovinSdk\$SdkInitializationListener;",
     ),
 )
 
