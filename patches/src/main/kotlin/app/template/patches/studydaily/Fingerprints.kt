@@ -5,11 +5,11 @@ import app.morphe.patcher.Fingerprint
 /**
  * Google Mobile Ads SDK initialiser.
  *
- * `MobileAds.initialize(Context, String)` is the entry point that starts the
- * AdMob/MASS ad SDK. Patching it to return early prevents the ad SDK from
- * initialising, so no ad requests are ever made.
+ * `MobileAds.a(Context, String)` is the obfuscated `MobileAds.initialize(Context, String)`.
+ * It is the entry point that starts the AdMob/MASS ad SDK. Patching it to return early
+ * prevents the ad SDK from initialising, so no ad requests are ever made.
  *
- * Verified in both jadx (`MobileAds.a(Context, String)`) and smali
+ * Verified in jadx (`MobileAds.a(Context, String)`) and smali
  * (`Lcom/google/android/gms/ads/MobileAds;->a(Landroid/content/Context;Ljava/lang/String;)V`).
  */
 object MobileAdsInitializeFingerprint : Fingerprint(
@@ -23,10 +23,10 @@ object MobileAdsInitializeFingerprint : Fingerprint(
 /**
  * Firebase Analytics event logger.
  *
- * `FirebaseAnalytics.a(HashMap)` is the obfuscated `logEvent` method. Patching
- * it to return early prevents analytics events from being dispatched to Firebase.
+ * `FirebaseAnalytics.a(HashMap)` is the obfuscated `logEvent(HashMap)`. Patching it to
+ * return early prevents analytics events from being dispatched to Firebase.
  *
- * Verified in both jadx (`FirebaseAnalytics.a(HashMap)`) and smali
+ * Verified in jadx (`FirebaseAnalytics.a(HashMap)`) and smali
  * (`Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/util/HashMap;)V`).
  */
 object FirebaseAnalyticsLogEventFingerprint : Fingerprint(
@@ -38,15 +38,32 @@ object FirebaseAnalyticsLogEventFingerprint : Fingerprint(
 )
 
 /**
+ * Pairip local installer check.
+ *
+ * `LicenseClient.performLocalInstallerCheck()` returns a boolean that Pairip uses to decide
+ * whether the app was installed from the Play Store (`com.android.vending`). On re-signed or
+ * sideloaded builds it returns false, which triggers the local-license-failure path and the
+ * "download from Google Play" store prompt. Patching it to return true makes the local
+ * installer check report success, sets `licenseCheckState = LOCAL_CHECK_OK`, and enables the
+ * background licensing service so the error dialog is not shown on final failure.
+ *
+ * Verified in smali (`Lcom/pairip/licensecheck/LicenseClient;->performLocalInstallerCheck()Z`).
+ */
+object LicenseClientPerformLocalInstallerCheckFingerprint : Fingerprint(
+    definingClass = "Lcom/pairip/licensecheck/LicenseClient;",
+    name = "performLocalInstallerCheck",
+    isStatic = false,
+    returnType = "Z",
+    parameters = emptyList(),
+)
+
+/**
  * Pairip licence-check local-pass gate.
  *
- * `LicenseClient.isLocalCheckPassed()` returns a boolean that Pairip uses to
- * decide whether the Play licensing check passed. On re-signed/sideloaded
- * builds it normally returns false, triggering store prompts and licence errors.
+ * `LicenseClient.isLocalCheckPassed()` returns whether the local licence check passed.
  * Patching it to return true makes every local licence check report success.
  *
- * Verified in smali
- * (`Lcom/pairip/licensecheck/LicenseClient;->isLocalCheckPassed()Z`).
+ * Verified in smali (`Lcom/pairip/licensecheck/LicenseClient;->isLocalCheckPassed()Z`).
  */
 object LicenseClientIsLocalCheckPassedFingerprint : Fingerprint(
     definingClass = "Lcom/pairip/licensecheck/LicenseClient;",

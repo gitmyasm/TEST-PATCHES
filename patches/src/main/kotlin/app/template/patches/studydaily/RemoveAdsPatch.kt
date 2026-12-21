@@ -6,14 +6,13 @@ import app.morphe.patcher.util.returnEarly
 /**
  * Remove Ads for StudyDaily.
  *
- * Patches `MobileAds.initialize(Context, String)` to return early, preventing
- * the Google Mobile Ads (AdMob/MASS) SDK from initialising. Without
- * initialisation, no ad requests are made and no ads are displayed.
+ * Patches `MobileAds.initialize(Context, String)` to return early, preventing the Google
+ * Mobile Ads (AdMob/MASS) SDK from initialising. Without initialisation, no ad requests are
+ * made and no ads are displayed.
  *
- * Not changed: the ad SDK classes remain in the APK; server-side ad
- * configuration (remote config, ad unit IDs, mediation settings) is not
- * touched; any ads loaded via WebView or Flutter plugins outside the Google
- * Mobile Ads SDK are not affected.
+ * Not changed: the ad SDK classes remain in the APK; server-side ad configuration (remote
+ * config, ad unit IDs, mediation settings) is not touched; any ads loaded via WebView or
+ * Flutter ad plugins outside the Google Mobile Ads SDK are not affected.
  */
 @Suppress("unused")
 val removeAdsPatch = bytecodePatch(

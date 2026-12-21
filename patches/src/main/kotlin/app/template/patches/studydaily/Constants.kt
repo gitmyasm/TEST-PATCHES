@@ -7,6 +7,7 @@ import app.morphe.patcher.patch.Compatibility
 val COMPATIBILITY_STUDYDAILY = Compatibility(
     name = "StudyDaily",
     packageName = "app.studydaily",
+    apkFileType = app.morphe.patcher.patch.ApkFileType.APKS,
     appIconColor = 0xFF0045,
     targets = listOf(
         AppTarget(version = "1.2.13"),

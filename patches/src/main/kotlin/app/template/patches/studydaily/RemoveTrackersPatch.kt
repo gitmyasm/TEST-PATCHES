@@ -35,14 +35,13 @@ private val TRACKER_META_DATA = setOf(
 /**
  * Remove Trackers for StudyDaily.
  *
- * Patches `FirebaseAnalytics.logEvent(HashMap)` to return early, stopping
- * analytics events from being dispatched to Firebase. Also removes Firebase
- * Analytics, Crashlytics, and Sessions components from the manifest so they
- * are never registered or started.
+ * Patches `FirebaseAnalytics.logEvent(HashMap)` to return early, stopping analytics events
+ * from being dispatched to Firebase. Also removes Firebase Analytics, Crashlytics, and
+ * Sessions components from the manifest so they are never registered or started.
  *
- * Not changed: server-side analytics configuration, Firebase Remote Config,
- * crash reporting that occurs in native code (libapp.so), and any tracking
- * done by the Flutter/Dart layer directly.
+ * Not changed: server-side analytics configuration, Firebase Remote Config, crash reporting
+ * that occurs in native code (libapp.so), and any tracking done by the Flutter/Dart layer
+ * directly.
  */
 @Suppress("unused")
 val removeTrackersPatch = patch(

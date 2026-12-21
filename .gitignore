@@ -134,3 +134,4 @@ node_modules/
 local.properties
 __pycache__/
 *.pyc
+work/
