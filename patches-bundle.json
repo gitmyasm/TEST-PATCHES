@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-17T04:50:10",
-  "description": "## [1.0.0-dev.117](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.116...v1.0.0-dev.117) (2026-12-17)\n\n### 🐛 Bug Fixes\n\n* AllowScreenshotAndRecordPatch - fix MethodReference API usage ([54ff6a4](https://github.com/gitmyasm/TEST-PATCHES/commit/54ff6a4c86db5db6fa3d8ec68ea22ffa2959edee))\n* APTI PLUS Allow Screenshot & Screen Record - bytecode patch for API 33 ([0898d6a](https://github.com/gitmyasm/TEST-PATCHES/commit/0898d6a122da97019a9c4091e7364bf54297a4fb))",
-  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.117/patches-1.0.0-dev.117.mpp",
+  "created_at": "2026-12-21T07:09:29",
+  "description": "## [1.0.0-dev.118](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.117...v1.0.0-dev.118) (2026-12-21)\n\n### ✨ New Features\n\n* Add StudyDaily patches ([a91fde3](https://github.com/gitmyasm/TEST-PATCHES/commit/a91fde3ca5a7a32b7dcb328431cab90d176840a2))\n* Add StudyDaily patches ([db9ee50](https://github.com/gitmyasm/TEST-PATCHES/commit/db9ee506ddd6fa60e419c8fcbc8d0623fea5ea87))\n* Add StudyDaily patches ([e18244b](https://github.com/gitmyasm/TEST-PATCHES/commit/e18244b2e2aebb5fd2ca5fb1b9d0055954fece13))\n* Add StudyDaily patches ([3329b0d](https://github.com/gitmyasm/TEST-PATCHES/commit/3329b0dff8a7992c80be64634b90744109baf001))\n* Add StudyDaily patches ([22484f4](https://github.com/gitmyasm/TEST-PATCHES/commit/22484f406af9024a2141add6a1ef4648344cca3e))\n* Add StudyDaily patches ([af0c9da](https://github.com/gitmyasm/TEST-PATCHES/commit/af0c9da80c83812301a4c5f0a4e095b2c11f685c))",
+  "download_url": "https://github.com/gitmyasm/TEST-PATCHES/releases/download/v1.0.0-dev.118/patches-1.0.0-dev.118.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.117"
+  "version": "1.0.0-dev.118"
 }

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.117",
+  "version": "1.0.0-dev.118",
   "patches": [
     {
       "name": "Allow Screenshot & Screen Record",
@@ -1872,6 +1872,33 @@
       "options": []
     },
     {
+      "name": "Remove Ads",
+      "description": "Disables the Google Mobile Ads (AdMob/MASS) SDK by returning early from MobileAds.initialize(). No ad requests are made after patching.\n\nNot changed: ad SDK classes remain in the APK; server-side ad configuration and remote config are untouched; non-Google ad sources (WebView, Flutter ad plugins) are not affected.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.studydaily",
+          "name": "StudyDaily",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.2.13",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Remove Ads & Promoted Apps",
       "description": "Removes ad identifiers, promotional app screens, and the promoted app row above the keyboard.",
       "default": false,
@@ -1998,6 +2025,33 @@
           "targets": [
             {
               "version": "8.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Trackers",
+      "description": "Stops Firebase Analytics event logging and removes Firebase Analytics, Crashlytics, and Sessions components from the manifest.\n\nNot changed: server-side analytics config, Firebase Remote Config, native crash reporting in libapp.so, and Dart-layer tracking.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.studydaily",
+          "name": "StudyDaily",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.2.13",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2390,6 +2444,33 @@
           "targets": [
             {
               "version": "26.44.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Makes Pairip's local licence check always report success by returning true from LicenseClient.isLocalCheckPassed().\n\nNot changed: RevenueCat entitlement checks (in the Dart/libapp.so layer), server-side subscription state, receipt validation, or backend-authorised features. Does not create a purchase or change account state.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.studydaily",
+          "name": "StudyDaily",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.2.13",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

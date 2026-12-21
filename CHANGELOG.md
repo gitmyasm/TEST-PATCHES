@@ -1,3 +1,14 @@
+## [1.0.0-dev.118](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.117...v1.0.0-dev.118) (2026-12-21)
+
+### ✨ New Features
+
+* Add StudyDaily patches ([a91fde3](https://github.com/gitmyasm/TEST-PATCHES/commit/a91fde3ca5a7a32b7dcb328431cab90d176840a2))
+* Add StudyDaily patches ([db9ee50](https://github.com/gitmyasm/TEST-PATCHES/commit/db9ee506ddd6fa60e419c8fcbc8d0623fea5ea87))
+* Add StudyDaily patches ([e18244b](https://github.com/gitmyasm/TEST-PATCHES/commit/e18244b2e2aebb5fd2ca5fb1b9d0055954fece13))
+* Add StudyDaily patches ([3329b0d](https://github.com/gitmyasm/TEST-PATCHES/commit/3329b0dff8a7992c80be64634b90744109baf001))
+* Add StudyDaily patches ([22484f4](https://github.com/gitmyasm/TEST-PATCHES/commit/22484f406af9024a2141add6a1ef4648344cca3e))
+* Add StudyDaily patches ([af0c9da](https://github.com/gitmyasm/TEST-PATCHES/commit/af0c9da80c83812301a4c5f0a4e095b2c11f685c))
+
 ## [1.0.0-dev.117](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.116...v1.0.0-dev.117) (2026-12-17)
 
 ### 🐛 Bug Fixes
