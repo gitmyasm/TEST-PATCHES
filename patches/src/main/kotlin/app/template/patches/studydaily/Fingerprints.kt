@@ -72,3 +72,23 @@ object LicenseClientIsLocalCheckPassedFingerprint : Fingerprint(
     returnType = "Z",
     parameters = emptyList(),
 )
+
+/**
+ * RevenueCat EntitlementInfo.toMap() serialiser.
+ *
+ * `lg8.n(EntitlementInfo)` converts an EntitlementInfo into a Map with an `"isActive"`
+ * entry from the real `EntitlementInfo.isActive` field. The caller (`CustomerInfo.toMap()`)
+ * posts this map to the Flutter layer via `Purchases-CustomerInfoUpdated`, and Dart reads
+ * `"isActive"` to decide whether premium is unlocked.
+ *
+ * Verified in jadx (`lg8.n(az0)` creates `do2("isActive", Boolean.valueOf(az0Var.b))`) and
+ * smali (`Llg8;->n(Laz0;)Ljava/util/Map;` reads `Laz0;->b:Z` at the `isActive` do2
+ * construction, returns the Map in v0).
+ */
+object EntitlementInfoToMapFingerprint : Fingerprint(
+    definingClass = "Llg8;",
+    name = "n",
+    isStatic = true,
+    returnType = "Ljava/util/Map;",
+    parameters = listOf("Laz0;"),
+)
