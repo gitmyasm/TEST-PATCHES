@@ -92,3 +92,26 @@ object EntitlementInfoToMapFingerprint : Fingerprint(
     returnType = "Ljava/util/Map;",
     parameters = listOf("Laz0;"),
 )
+
+/**
+ * RevenueCat CustomerInfo.toMap() serialiser (xv.m case 1).
+ *
+ * `xv.m(Object)` is the coroutine continuation that builds the CustomerInfo map sent to
+ * the Flutter layer via `Purchases-CustomerInfoUpdated`. Case 1 handles `bl0` (CustomerInfo)
+ * and builds `entitlements.active` from `bz0.c` (active entitlements). Since a non-subscribing
+ * user has no entitlements, `lg8.n()` is never called and the existing `isActive` patch
+ * never fires. This fingerprint targets `CustomerInfo.toMap()` so we can inject a fake
+ * `"premium"` entitlement into the `active` map.
+ *
+ * Verified in jadx (`xv.m` case 1 iterates `bz0Var.c.entrySet()` calling `lg8.n()` on each
+ * az0, then wraps the result in `do2("active", linkedHashMap2)`) and smali
+ * (`Lxv;->m(Ljava/lang/Object;)Ljava/lang/Object;` case `:pswitch_5` checks `Lbl0;`,
+ * reads `Lbz0;->c`, loops calling `Llg8;->n`, then creates `do2("active", ...)`).
+ */
+object CustomerInfoToMapFingerprint : Fingerprint(
+    definingClass = "Lxv;",
+    name = "m",
+    isStatic = false,
+    returnType = "Ljava/lang/Object;",
+    parameters = listOf("Ljava/lang/Object;"),
+)
