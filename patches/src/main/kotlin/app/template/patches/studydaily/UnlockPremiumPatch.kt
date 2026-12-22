@@ -5,7 +5,7 @@ import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
-import com.android.tools.smali.dexlib2.iface.instruction.StringReference
+import com.android.tools.smali.dexlib2.iface.reference.StringReference
 
 private fun guard(ok: Boolean, message: String) {
     if (!ok) throw PatchException("StudyDaily premium unlock structural check failed: $message")
@@ -52,7 +52,7 @@ val unlockPremiumPatch = patch(
         // At this point v12 holds the entitlements.active LinkedHashMap.
         val activeIndex = instructions.indexOfFirst { instr ->
             (instr.opcode == Opcode.CONST_STRING || instr.opcode == Opcode.CONST_STRING_JUMBO) &&
-                (instr as? ReferenceInstruction)?.reference as? StringReference?.string == "active"
+                ((instr as? ReferenceInstruction)?.reference as? StringReference)?.string == "active"
         } ?: throw PatchException('const-string "active" not found in CustomerInfo.toMap')
 
         method.addInstructions(
