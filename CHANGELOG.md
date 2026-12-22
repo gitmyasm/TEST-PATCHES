@@ -1,3 +1,13 @@
+## [1.0.0-dev.121](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.120...v1.0.0-dev.121) (2026-12-21)
+
+### ✨ New Features
+
+* Add Bangla Dictionary patches ([93d0235](https://github.com/gitmyasm/TEST-PATCHES/commit/93d0235aee8fcc93dd90f57c64465422fd427103))
+
+### 🐛 Bug Fixes
+
+* escape $ in AppLovin SdkInitializationListener type descriptor ([3ad2ebe](https://github.com/gitmyasm/TEST-PATCHES/commit/3ad2ebe27a63a84083e5c9fc91f201e485f24de9))
+
 ## [1.0.0-dev.120](https://github.com/gitmyasm/TEST-PATCHES/compare/v1.0.0-dev.119...v1.0.0-dev.120) (2026-12-21)
 
 ### ✨ New Features

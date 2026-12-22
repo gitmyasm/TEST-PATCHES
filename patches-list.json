@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.120",
+  "version": "1.0.0-dev.121",
   "patches": [
     {
       "name": "Allow Screenshot & Screen Record",
@@ -220,6 +220,33 @@
           "targets": [
             {
               "version": "10.86.13",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Bypass License Check",
+      "description": "Makes Pairip's local installer check always report success by returning true from LicenseClient.performLocalInstallerCheck(). This stops the 'download from Google Play' store prompt that appears on re-signed/sideloaded builds.\n\nNot changed: Play Billing entitlement checks, server-side subscription state, receipt validation, or backend-authorised features. Does not create a purchase or change account state.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.hdictionary.bn",
+          "name": "Bangla Dictionary",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "11.6.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1844,6 +1871,33 @@
     },
     {
       "name": "Remove Ads",
+      "description": "Disables the AppLovin MAX ad SDK by returning early from AppLovinSdk.initialize(). No ad requests are made after patching.\n\nNot changed: ad SDK classes remain in the APK; server-side ad configuration and remote config are untouched; non-AppLovin ad sources (WebView, other ad networks) are not affected.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.hdictionary.bn",
+          "name": "Bangla Dictionary",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "11.6.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Ads",
       "description": "Skips ad proxy startup and player popup ad display so ads are not shown locally.",
       "default": true,
       "category": null,
@@ -1969,6 +2023,33 @@
           "targets": [
             {
               "version": "4.12",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Trackers",
+      "description": "Removes Firebase Data Transport components from the manifest and strips advertising-ID and ad-services permissions.\n\nNot changed: server-side analytics config, native crash reporting, and tracking done by the ad SDKs themselves (covered by Remove Ads).",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.hdictionary.bn",
+          "name": "Bangla Dictionary",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "11.6.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2388,6 +2469,33 @@
           "targets": [
             {
               "version": "4.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Unlocks Bangla Dictionary premium by making ii2.x(SharedPreferences) always return true, so the app reports the 'remove_ads' product as purchased.\n\nNot changed: server-side entitlements, Play Billing, receipt validation, or backend-authorised features. Does not create a purchase or change account state.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.hdictionary.bn",
+          "name": "Bangla Dictionary",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "11.6.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
